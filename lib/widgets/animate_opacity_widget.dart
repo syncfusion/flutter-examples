@@ -1,5 +1,5 @@
 ///flutter package import
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Creates a widget that makes its child partially transparent.
 class AnimateOpacityWidget extends StatefulWidget {

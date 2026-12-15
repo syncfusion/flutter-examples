@@ -1,8 +1,8 @@
 /// Package import.
+import 'package:intl/intl.dart';
 // ignore_for_file: cast_nullable_to_non_nullable
 
-import 'package:flutter/material.dart';
-import 'package:intl/intl.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Chart import.
 import 'package:syncfusion_flutter_charts/charts.dart';

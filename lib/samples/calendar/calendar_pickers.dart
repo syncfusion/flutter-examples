@@ -1,6 +1,6 @@
 /// Package imports.
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Calendar import.
 import 'package:syncfusion_flutter_calendar/calendar.dart';

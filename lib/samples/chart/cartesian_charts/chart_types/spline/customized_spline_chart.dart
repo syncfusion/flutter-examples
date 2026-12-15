@@ -2,9 +2,10 @@
 import 'dart:math';
 import 'dart:ui';
 
-/// Package imports.
-import 'package:flutter/material.dart';
 import 'package:intl/intl.dart' show DateFormat;
+
+/// Package imports.
+import 'package:material_ui/material_ui.dart';
 
 /// Chart import.
 import 'package:syncfusion_flutter_charts/charts.dart';
@@ -246,9 +247,6 @@ Path? _dashPath(
   Path source, {
   required _CircularIntervalList<double> dashArray,
 }) {
-  if (source == null) {
-    return null;
-  }
   const double initialValue = 0.0;
   final Path path = Path();
   for (final PathMetric measurePath in source.computeMetrics()) {

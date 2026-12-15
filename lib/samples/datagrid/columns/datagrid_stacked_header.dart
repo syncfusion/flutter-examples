@@ -1,7 +1,7 @@
 /// Package imports
 // ignore_for_file: depend_on_referenced_packages
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Core import
 import 'package:syncfusion_flutter_core/theme.dart';

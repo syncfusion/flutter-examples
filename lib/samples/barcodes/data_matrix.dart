@@ -1,5 +1,5 @@
 /// Flutter package imports
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Barcode imports
 import 'package:syncfusion_flutter_barcodes/barcodes.dart';
@@ -88,8 +88,9 @@ class _DataMatrixGeneratorState extends SampleViewState {
                 child: Align(
                   alignment: Alignment.bottomLeft,
                   child: Theme(
-                    data: Theme.of(context)
-                        .copyWith(canvasColor: model.drawerBackgroundColor),
+                    data: Theme.of(
+                      context,
+                    ).copyWith(canvasColor: model.drawerBackgroundColor),
                     child: TextField(
                       style: TextStyle(color: model.textColor),
                       decoration: InputDecoration(

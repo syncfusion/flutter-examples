@@ -1,7 +1,7 @@
 /// Flutter package imports.
 import 'package:flutter/foundation.dart';
 import 'package:flutter/gestures.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Map import.
 import 'package:syncfusion_flutter_maps/maps.dart';
@@ -92,8 +92,9 @@ class _MapCrosshairPageState extends SampleViewState {
               child: TextField(
                 controller: _textController,
                 enabled: false,
-                style: Theme.of(context).textTheme.bodySmall
-                    ?.apply(color: Colors.black),
+                style: Theme.of(
+                  context,
+                ).textTheme.bodySmall?.apply(color: Colors.black),
                 decoration: const InputDecoration(border: InputBorder.none),
               ),
             ),

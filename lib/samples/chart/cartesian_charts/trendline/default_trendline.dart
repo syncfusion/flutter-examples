@@ -1,7 +1,7 @@
 /// Package imports.
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Chart import.
 import 'package:syncfusion_flutter_charts/charts.dart';
@@ -399,8 +399,9 @@ class _TrendLineDefaultState extends SampleViewState {
             polynomialOrder: _polynomialOrder,
             period: _period,
             onRenderDetailsUpdate: (TrendlineRenderParams args) {
-              _rSquare = double.parse(args.rSquaredValue!.toStringAsFixed(4))
-                  .toString();
+              _rSquare = double.parse(
+                args.rSquaredValue!.toStringAsFixed(4),
+              ).toString();
               _slope = args.slope;
               _intercept = args.intercept;
               _createSlopeEquation(_slope, _intercept);

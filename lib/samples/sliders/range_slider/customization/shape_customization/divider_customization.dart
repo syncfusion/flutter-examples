@@ -1,7 +1,7 @@
 ///Package imports
-import 'package:flutter/material.dart';
 // ignore: depend_on_referenced_packages
 import 'package:intl/intl.dart' show NumberFormat;
+import 'package:material_ui/material_ui.dart';
 
 ///Core theme import
 // ignore: depend_on_referenced_packages

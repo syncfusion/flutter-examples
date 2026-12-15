@@ -1,10 +1,11 @@
 /// Dart import.
 import 'dart:convert';
 
-/// Package imports.
-import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:intl/intl.dart';
+
+/// Package imports.
+import 'package:material_ui/material_ui.dart';
 
 /// Chart import.
 import 'package:syncfusion_flutter_charts/charts.dart';

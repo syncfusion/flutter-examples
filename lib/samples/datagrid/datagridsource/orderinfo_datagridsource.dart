@@ -1,9 +1,10 @@
 /// Dart import
 import 'dart:math' as math;
 
-/// Package imports
-import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
+
+/// Package imports
+import 'package:material_ui/material_ui.dart';
 // ignore: depend_on_referenced_packages
 import 'package:syncfusion_flutter_datagrid/datagrid.dart';
 

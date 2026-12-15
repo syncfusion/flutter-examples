@@ -2,7 +2,7 @@
 import 'dart:math';
 
 /// Package import.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Chart import.
 import 'package:syncfusion_flutter_charts/charts.dart';
@@ -220,7 +220,7 @@ class _IntervalTypeState extends SampleViewState {
                 value: _selectedIntervalType,
                 items: _intervalType!.map((String value) {
                   return DropdownMenuItem<String>(
-                    value: (value != null) ? value : 'left',
+                    value: value,
                     child: Text(
                       value,
                       softWrap: false,

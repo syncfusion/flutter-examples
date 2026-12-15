@@ -1,6 +1,6 @@
 /// Package imports.
-import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Chart import.
 import 'package:syncfusion_flutter_charts/charts.dart';
@@ -103,7 +103,7 @@ class _EdgeLabelState extends SampleViewState {
                     value: _selectedType,
                     items: _edgeList!.map((String value) {
                       return DropdownMenuItem<String>(
-                        value: (value != null) ? value : 'hide',
+                        value: value,
                         child: Text(
                           value,
                           style: TextStyle(color: model.textColor),

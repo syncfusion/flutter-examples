@@ -1,6 +1,6 @@
-import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:intl/intl.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../custom_widgets/custom_buttons.dart';
 import '../custom_widgets/custom_drop_down_menu.dart';
@@ -298,8 +298,9 @@ class _BudgetsCenterDialogState extends State<BudgetsCenterDialog> {
       ),
       notes: _remarkController.text,
       expense: 0,
-      createdDate: DateFormat(widget.userDetails.userProfile.dateFormat)
-          .parse(_dateController.text),
+      createdDate: DateFormat(
+        widget.userDetails.userProfile.dateFormat,
+      ).parse(_dateController.text),
       category: _categoryController.text,
     );
   }

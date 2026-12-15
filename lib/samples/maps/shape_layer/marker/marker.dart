@@ -1,10 +1,11 @@
 ///Dart import
 import 'dart:async';
 
-///Flutter package imports
-import 'package:flutter/material.dart';
 // ignore: depend_on_referenced_packages
 import 'package:intl/intl.dart' show DateFormat;
+
+///Flutter package imports
+import 'package:material_ui/material_ui.dart';
 
 ///Core theme import
 // ignore: depend_on_referenced_packages
@@ -249,14 +250,17 @@ class _ClockWidgetState extends State<_ClockWidget> {
         ),
         Text(
           widget.countryName,
-          style: Theme.of(context).textTheme.bodyMedium!
-              .copyWith(fontWeight: FontWeight.bold),
+          style: Theme.of(
+            context,
+          ).textTheme.bodyMedium!.copyWith(fontWeight: FontWeight.bold),
         ),
         Center(
           child: Text(
             _currentTime,
-            style: Theme.of(context).textTheme.labelSmall!
-                .copyWith(letterSpacing: 0.5, fontWeight: FontWeight.w500),
+            style: Theme.of(context).textTheme.labelSmall!.copyWith(
+              letterSpacing: 0.5,
+              fontWeight: FontWeight.w500,
+            ),
           ),
         ),
       ],

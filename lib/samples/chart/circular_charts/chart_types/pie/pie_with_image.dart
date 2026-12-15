@@ -3,7 +3,7 @@ import 'dart:async';
 import 'dart:ui' as ui;
 
 /// Package import.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Chart import.
 import 'package:syncfusion_flutter_charts/charts.dart';
@@ -161,12 +161,9 @@ class _PieImageShaderState extends SampleViewState {
             explodeOffset: '3%',
             radius: isCardView ? '85%' : '63%',
             dataLabelMapper: (_ChartShaderData data, int index) => data.text,
-            pointShaderMapper: (
-              dynamic data,
-              int index,
-              Color color,
-              Rect rect,
-            ) => data.shader,
+            pointShaderMapper:
+                (dynamic data, int index, Color color, Rect rect) =>
+                    data.shader,
             dataLabelSettings: DataLabelSettings(
               isVisible: true,
               labelPosition: ChartDataLabelPosition.outside,

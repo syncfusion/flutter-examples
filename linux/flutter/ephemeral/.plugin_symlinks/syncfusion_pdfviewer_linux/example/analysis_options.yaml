@@ -1,0 +1,6 @@
+analyzer:
+  errors:
+    invalid_dependency: ignore
+  exclude:
+    - build/**
+    - linux/**

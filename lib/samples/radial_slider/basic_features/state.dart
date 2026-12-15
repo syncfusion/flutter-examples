@@ -1,5 +1,5 @@
 ///Package imports
-import 'package:flutter/cupertino.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
 
 ///calendar import
 import 'package:syncfusion_flutter_gauges/gauges.dart';

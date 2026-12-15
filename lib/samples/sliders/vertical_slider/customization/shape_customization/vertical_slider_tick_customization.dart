@@ -1,10 +1,11 @@
 ///Dart import
 import 'dart:math' as math;
 
-///flutter package import
-import 'package:flutter/material.dart';
 // ignore: depend_on_referenced_packages
 import 'package:intl/intl.dart' show NumberFormat;
+
+///flutter package import
+import 'package:material_ui/material_ui.dart';
 
 ///Core theme import
 // ignore: depend_on_referenced_packages

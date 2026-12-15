@@ -1,8 +1,8 @@
 import 'dart:async';
 
-import 'package:flutter/material.dart';
 import 'package:flutter_markdown/flutter_markdown.dart';
 import 'package:google_generative_ai/google_generative_ai.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:syncfusion_flutter_chat/assist_view.dart';
 
 import '../../model/sample_view.dart';
@@ -232,7 +232,8 @@ class _AssistViewState extends SampleViewState {
       if (model.assistApiKey.isEmpty) {
         _addMessageAndRebuild(
           AssistMessage.response(
-            data: 'Please connect to your preferred AI server for real-time queries.',
+            data:
+                'Please connect to your preferred AI server for real-time queries.',
             author: _aiAuthor,
             time: DateTime.now(),
           ),
@@ -322,7 +323,7 @@ class _AssistViewState extends SampleViewState {
             value: _selectedAlignment,
             items: _bubbleAlignmentItem.map((String value) {
               return DropdownMenuItem<String>(
-                value: (value != null) ? value : 'Auto',
+                value: value,
                 child: Text(
                   value,
                   textAlign: TextAlign.center,
@@ -378,7 +379,7 @@ class _AssistViewState extends SampleViewState {
             value: _selectedBehavior,
             items: _placeholderBehaviorItem.map((String value) {
               return DropdownMenuItem<String>(
-                value: (value != null) ? value : 'Scroll',
+                value: value,
                 child: Text(
                   value,
                   textAlign: TextAlign.center,

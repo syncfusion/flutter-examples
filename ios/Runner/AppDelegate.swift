@@ -2,18 +2,15 @@ import UIKit
 import Flutter
 
 @main
-@objc class AppDelegate: FlutterAppDelegate {
+@objc class AppDelegate: FlutterAppDelegate, FlutterImplicitEngineDelegate {
 
     var uiController: UIDocumentInteractionController?
 
-    override func application(
-        _ application: UIApplication,
-        didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?
-    ) -> Bool {
-        let controller = window?.rootViewController as! FlutterViewController
+    func didInitializeImplicitFlutterEngine(_ engineBridge: FlutterImplicitEngineBridge) {
+        GeneratedPluginRegistrant.register(with: engineBridge.pluginRegistry)
 
         let viewPdfFileChannel = FlutterMethodChannel(name: "launchFile",
-                                                       binaryMessenger: controller.binaryMessenger)
+                                                       binaryMessenger: engineBridge.applicationRegistrar.messenger())
 
         viewPdfFileChannel.setMethodCallHandler { [weak self] (call: FlutterMethodCall, result: @escaping FlutterResult) in
             guard let self = self else { return }
@@ -47,7 +44,7 @@ import Flutter
                     do {
                         if !(self.uiController?.presentPreview(animated: true) ?? false) {
                             self.uiController?.presentOpenInMenu(from: CGRect(x: 200, y: 20, width: 100, height: 100),
-                                                                  in: controller.view,
+                                                                  in: self.rootViewController()?.view ?? UIView(),
                                                                   animated: true)
                         }
                     } catch {
@@ -57,13 +54,18 @@ import Flutter
             }
         }
 
-        GeneratedPluginRegistrant.register(with: self)
-        return super.application(application, didFinishLaunchingWithOptions: launchOptions)
+    }
+
+    fileprivate func rootViewController() -> UIViewController? {
+        let windows = UIApplication.shared.connectedScenes
+            .compactMap { $0 as? UIWindowScene }
+            .flatMap { $0.windows }
+        return (windows.first { $0.isKeyWindow } ?? windows.first)?.rootViewController
     }
 }
 
 extension AppDelegate: UIDocumentInteractionControllerDelegate {
     func documentInteractionControllerViewControllerForPreview(_ controller: UIDocumentInteractionController) -> UIViewController {
-        return UIApplication.shared.delegate!.window!!.rootViewController!
+        return rootViewController() ?? UIViewController()
     }
 }

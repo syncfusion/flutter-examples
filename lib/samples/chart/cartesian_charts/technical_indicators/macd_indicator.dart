@@ -1,6 +1,6 @@
 /// Package imports.
-import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Chart import.
 import 'package:syncfusion_flutter_charts/charts.dart';
@@ -211,7 +211,7 @@ class _MACDIndicatorState extends SampleViewState {
             value: _selectedMacdIndicatorType,
             items: _macdIndicatorTypeList!.map((String value) {
               return DropdownMenuItem<String>(
-                value: (value != null) ? value : 'Both',
+                value: value,
                 child: Text(value, style: TextStyle(color: model.textColor)),
               );
             }).toList(),

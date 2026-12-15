@@ -2,7 +2,7 @@
 import 'dart:math';
 
 /// Package import.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Chart import.
 import 'package:syncfusion_flutter_charts/charts.dart';
@@ -103,10 +103,9 @@ class _InfiniteScrollingState extends SampleViewState {
         themeData.useMaterial3,
         themeData.brightness == Brightness.light,
       ),
-      loadMoreIndicatorBuilder: (
-        BuildContext context,
-        ChartSwipeDirection direction,
-      ) => _buildLoadMoreIndicator(context, direction),
+      loadMoreIndicatorBuilder:
+          (BuildContext context, ChartSwipeDirection direction) =>
+              _buildLoadMoreIndicator(context, direction),
     );
   }
 

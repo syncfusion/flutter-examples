@@ -1,10 +1,10 @@
 import 'dart:async';
 
-import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_markdown/flutter_markdown.dart';
 import 'package:google_generative_ai/google_generative_ai.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:syncfusion_flutter_chat/assist_view.dart';
 
 import '../../model/sample_view.dart';
@@ -128,7 +128,8 @@ class AssistViewState extends SampleViewState {
         setState(() {
           _addMessageAndRebuild(
             AssistMessage.response(
-              data: 'Please connect to your preferred AI server for real-time queries.',
+              data:
+                  'Please connect to your preferred AI server for real-time queries.',
               author: _aiAuthor,
               toolbarItems: _buildToolbarItems(),
             ),
@@ -1179,12 +1180,10 @@ class _GradientBorder extends SingleChildRenderObjectWidget {
 
 class _RenderGradientBorder extends RenderProxyBox {
   _RenderGradientBorder({
-    required Gradient gradient,
-    required double width,
-    required Radius borderRadius,
-  }) : _gradient = gradient,
-       _width = width,
-       _borderRadius = borderRadius;
+    required Gradient this._gradient,
+    required this._width,
+    required this._borderRadius,
+  });
 
   Gradient? get gradient => _gradient;
   Gradient? _gradient;

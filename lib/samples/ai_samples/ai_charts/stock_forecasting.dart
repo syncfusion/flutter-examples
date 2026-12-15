@@ -3,10 +3,10 @@ import 'dart:async';
 import 'dart:convert';
 import 'dart:math';
 
-import 'package:flutter/material.dart';
-import 'package:intl/intl.dart';
 // ignore: directives_ordering
 import 'package:google_generative_ai/google_generative_ai.dart';
+import 'package:intl/intl.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Chart import.
 import 'package:syncfusion_flutter_charts/charts.dart';
@@ -514,7 +514,7 @@ class _StockForecastingSampleState extends SampleViewState
         value: _selectedSeriesType,
         items: _seriesType!.map((String value) {
           return DropdownMenuItem<String>(
-            value: (value != null) ? value : 'Candle',
+            value: value,
             child: Text(value, style: TextStyle(color: model.textColor)),
           );
         }).toList(),

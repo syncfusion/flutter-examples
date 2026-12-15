@@ -1,5 +1,5 @@
 /// Flutter package imports
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Barcode imports
 import 'package:syncfusion_flutter_barcodes/barcodes.dart';
@@ -106,8 +106,9 @@ class _QRCodeGeneratorState extends SampleViewState {
                   Align(
                     alignment: Alignment.bottomLeft,
                     child: Theme(
-                      data: Theme.of(context)
-                          .copyWith(canvasColor: model.drawerBackgroundColor),
+                      data: Theme.of(
+                        context,
+                      ).copyWith(canvasColor: model.drawerBackgroundColor),
                       child: TextField(
                         style: TextStyle(color: model.textColor),
                         decoration: InputDecoration(
@@ -153,7 +154,7 @@ class _QRCodeGeneratorState extends SampleViewState {
                   value: _selectedInputMode,
                   items: _encoding.map((String value) {
                     return DropdownMenuItem<String>(
-                      value: (value != null) ? value : 'binary',
+                      value: value,
                       child: Text(
                         value,
                         textAlign: TextAlign.center,
@@ -193,7 +194,7 @@ class _QRCodeGeneratorState extends SampleViewState {
                   value: _selectedErrorCorrectionLevel,
                   items: _errorCorrectionLevels.map((String value) {
                     return DropdownMenuItem<String>(
-                      value: (value != null) ? value : 'quartile',
+                      value: value,
                       child: Text(
                         value,
                         textAlign: TextAlign.center,

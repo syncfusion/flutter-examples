@@ -1,6 +1,6 @@
 // Create this file: flutter_examples/lib/showcase_samples/stock_analysis/stock_home/stock_panel_view/watchlist_action_dialog.dart
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
 import '../../dialogs/mobile_dialog.dart';
@@ -123,8 +123,9 @@ class _WatchlistActionDialogState extends State<WatchlistActionDialog> {
           widget.isRemoving
               ? 'Remove Stock in Watchlist'
               : 'Add Stock in Watchlist',
-          style: Theme.of(context).textTheme.titleLarge
-              ?.copyWith(color: colorScheme.onSurface),
+          style: Theme.of(
+            context,
+          ).textTheme.titleLarge?.copyWith(color: colorScheme.onSurface),
           overflow: TextOverflow.ellipsis,
         ),
         buildCloseIconButton(context, () {
@@ -142,8 +143,9 @@ class _WatchlistActionDialogState extends State<WatchlistActionDialog> {
       widget.isRemoving
           ? 'Select Watchlist to Remove From'
           : 'Select Watchlist',
-      style: Theme.of(context).textTheme.titleMedium
-          ?.copyWith(color: colorScheme.onSurface),
+      style: Theme.of(
+        context,
+      ).textTheme.titleMedium?.copyWith(color: colorScheme.onSurface),
     );
   }
 

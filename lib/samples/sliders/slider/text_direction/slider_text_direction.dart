@@ -1,6 +1,6 @@
-import 'package:flutter/material.dart';
 // ignore: depend_on_referenced_packages
 import 'package:intl/intl.dart' hide TextDirection;
+import 'package:material_ui/material_ui.dart';
 
 ///Core theme import
 // ignore: depend_on_referenced_packages

@@ -1,5 +1,5 @@
 ///Flutter package imports
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 ///Core theme import
 // ignore: depend_on_referenced_packages

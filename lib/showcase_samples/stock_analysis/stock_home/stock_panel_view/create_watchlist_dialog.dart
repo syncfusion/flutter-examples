@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
 import '../../dialogs/mobile_dialog.dart';
@@ -92,8 +92,10 @@ class _CreateWatchlistDialogState extends State<CreateWatchlistDialog> {
 
     return Text(
       'New Watchlist',
-      style: Theme.of(context).textTheme.titleLarge
-          ?.copyWith(color: colorScheme.onSurface, fontWeight: fontWeight500()),
+      style: Theme.of(context).textTheme.titleLarge?.copyWith(
+        color: colorScheme.onSurface,
+        fontWeight: fontWeight500(),
+      ),
     );
   }
 
@@ -159,8 +161,9 @@ class _CreateWatchlistDialogState extends State<CreateWatchlistDialog> {
 
     return Text(
       'New Watchlist Name',
-      style: Theme.of(context).textTheme.bodyMedium
-          ?.copyWith(color: colorScheme.onSurfaceVariant),
+      style: Theme.of(
+        context,
+      ).textTheme.bodyMedium?.copyWith(color: colorScheme.onSurfaceVariant),
     );
   }
 
@@ -183,8 +186,9 @@ class _CreateWatchlistDialogState extends State<CreateWatchlistDialog> {
 
     return Text(
       'Select stock to add to your new watchlist',
-      style: Theme.of(context).textTheme.bodyMedium
-          ?.copyWith(color: colorScheme.onSurfaceVariant),
+      style: Theme.of(
+        context,
+      ).textTheme.bodyMedium?.copyWith(color: colorScheme.onSurfaceVariant),
     );
   }
 

@@ -1,6 +1,6 @@
 /// Package imports.
-import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Chart import.
 import 'package:syncfusion_flutter_charts/charts.dart';
@@ -164,7 +164,7 @@ class _PyramidSmartLabelState extends SampleViewState {
             value: _selectedPosition,
             items: _labelPosition!.map((String value) {
               return DropdownMenuItem<String>(
-                value: (value != null) ? value : 'outside',
+                value: value,
                 child: Text(value, style: TextStyle(color: model.textColor)),
               );
             }).toList(),
@@ -205,7 +205,7 @@ class _PyramidSmartLabelState extends SampleViewState {
                 ? null
                 : _overflowModeList!.map((String value) {
                     return DropdownMenuItem<String>(
-                      value: (value != null) ? value : 'none',
+                      value: value,
                       child: Text(
                         value,
                         style: TextStyle(color: model.textColor),
@@ -256,7 +256,7 @@ class _PyramidSmartLabelState extends SampleViewState {
                 ? null
                 : _labelIntersectActionList!.map((String value) {
                     return DropdownMenuItem<String>(
-                      value: (value != null) ? value : 'shift',
+                      value: value,
                       child: Text(
                         value,
                         style: TextStyle(color: model.textColor),

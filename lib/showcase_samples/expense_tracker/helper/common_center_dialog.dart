@@ -1,6 +1,6 @@
 import 'dart:ui';
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 // A helper widget to display a centered dialog with customizable properties.
 class CommonCenterDialog extends StatelessWidget {

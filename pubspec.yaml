@@ -1,12 +1,12 @@
 
 name: flutter_examples
 description: This project contains the Syncfusion Flutter UI widgets examples.
-version: 35.1.37
+version: 36.1.28
 homepage: https://github.com/syncfusion/flutter-examples
 
 environment:
-  sdk: ^3.7.0
-  flutter: '>=3.35.1'
+  sdk: ^3.12.0
+  flutter: '>=3.44.0'
 
 flutter:
   uses-material-design: true
@@ -93,7 +93,7 @@ dependencies:
   flutter_svg: ^2.1.0
   url_launcher: ^6.3.1
   image_picker: ^1.1.2
-  desktop_window: 0.4.2
+  desktop_window: 0.4.4
   path_provider: ^2.1.5
   cupertino_icons: ^1.0.8
   intl: ">=0.18.1 <0.21.0"
@@ -101,19 +101,19 @@ dependencies:
   flutter_markdown: ^0.7.4+1
   google_generative_ai: ^0.4.6
   path_provider_foundation: ^2.1.0
-  syncfusion_localizations: ^35.1.37
-  syncfusion_flutter_datagrid_export: ^35.1.37
-  syncfusion_flutter_calendar: ^35.1.37
-  syncfusion_flutter_datepicker: ^35.1.37       
-  syncfusion_flutter_charts: ^35.1.37
-  syncfusion_flutter_gauges: ^35.1.37
-  syncfusion_flutter_sliders: ^35.1.37
-  syncfusion_flutter_pdf: ^35.1.37
-  syncfusion_flutter_barcodes: ^35.1.37
-  syncfusion_officechart: ^35.1.37
-  syncfusion_flutter_maps: ^35.1.37
-  syncfusion_flutter_signaturepad: ^35.1.37
-  syncfusion_flutter_pdfviewer: ^35.1.37
-  syncfusion_flutter_treemap: ^35.1.37
-  syncfusion_flutter_chat: ^35.1.37
+  syncfusion_localizations: ^36.1.28
+  syncfusion_flutter_datagrid_export: ^36.1.28
+  syncfusion_flutter_calendar: ^36.1.28
+  syncfusion_flutter_datepicker: ^36.1.28       
+  syncfusion_flutter_charts: ^36.1.28
+  syncfusion_flutter_gauges: ^36.1.28
+  syncfusion_flutter_sliders: ^36.1.28
+  syncfusion_flutter_pdf: ^36.1.28
+  syncfusion_flutter_barcodes: ^36.1.28
+  syncfusion_officechart: ^36.1.28
+  syncfusion_flutter_maps: ^36.1.28
+  syncfusion_flutter_signaturepad: ^36.1.28
+  syncfusion_flutter_pdfviewer: ^36.1.28
+  syncfusion_flutter_treemap: ^36.1.28
+  syncfusion_flutter_chat: ^36.1.28
       

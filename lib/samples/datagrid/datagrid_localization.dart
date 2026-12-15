@@ -4,7 +4,7 @@
 import 'dart:ui';
 
 ///Package imports
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Core theme import
 import 'package:syncfusion_flutter_core/theme.dart';
@@ -197,13 +197,15 @@ class _LocalizationDataGridState extends LocalizationSampleViewState {
             Container(
               height: _dataPagerHeight,
               decoration: BoxDecoration(
-                color: Theme.of(context).colorScheme.surface
-                    .withValues(alpha: 0.12),
+                color: Theme.of(
+                  context,
+                ).colorScheme.surface.withValues(alpha: 0.12),
                 border: Border(
                   top: BorderSide(
                     width: .5,
-                    color: Theme.of(context).colorScheme.onSurface
-                        .withValues(alpha: 0.12),
+                    color: Theme.of(
+                      context,
+                    ).colorScheme.onSurface.withValues(alpha: 0.12),
                   ),
                 ),
               ),

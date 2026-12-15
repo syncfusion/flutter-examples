@@ -3,8 +3,8 @@ import 'dart:convert';
 /// Flutter package imports
 import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:flutter/gestures.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Map import
 // ignore: import_of_legacy_library_into_null_safe
@@ -310,10 +310,8 @@ class _MapPolygonPageState extends SampleViewState {
 }
 
 /// Builder for expanded button
-typedef ExpandableButtonWidgetBuilder = _ExpandedButton Function(
-  int index,
-  BuildContext context,
-);
+typedef ExpandableButtonWidgetBuilder =
+    _ExpandedButton Function(int index, BuildContext context);
 
 /// Renders the expandable animated button
 class ExpandableAnimatedButton extends StatefulWidget {

@@ -1,7 +1,7 @@
 /// Package imports.
-import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:intl/intl.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Calendar import.
 import 'package:syncfusion_flutter_calendar/calendar.dart';
@@ -2863,24 +2863,29 @@ class _AppointmentEditorWebState extends State<AppointmentEditorWeb> {
                                                             lastDate: DateTime(
                                                               2050,
                                                             ),
-                                                            builder: (BuildContext context, Widget? child) {
-                                                              return Theme(
-                                                                data: ThemeData(
-                                                                  brightness: widget
-                                                                      .model
-                                                                      .themeData
-                                                                      .colorScheme
-                                                                      .brightness,
-                                                                  colorScheme:
-                                                                      getColorScheme(
-                                                                        widget
-                                                                            .model,
-                                                                        true,
-                                                                      ),
-                                                                ),
-                                                                child: child!,
-                                                              );
-                                                            },
+                                                            builder:
+                                                                (
+                                                                  BuildContext
+                                                                  context,
+                                                                  Widget? child,
+                                                                ) {
+                                                                  return Theme(
+                                                                    data: ThemeData(
+                                                                      brightness: widget
+                                                                          .model
+                                                                          .themeData
+                                                                          .colorScheme
+                                                                          .brightness,
+                                                                      colorScheme:
+                                                                          getColorScheme(
+                                                                            widget.model,
+                                                                            true,
+                                                                          ),
+                                                                    ),
+                                                                    child:
+                                                                        child!,
+                                                                  );
+                                                                },
                                                           );
                                                           if (pickedDate ==
                                                               null) {
@@ -3713,9 +3718,10 @@ class _AppointmentEditorWebState extends State<AppointmentEditorWeb> {
                               null) {
                             final Appointment? parentAppointment =
                                 widget.events.getPatternAppointment(
-                                  widget.selectedAppointment,
-                                  '',
-                                ) as Appointment?;
+                                      widget.selectedAppointment,
+                                      '',
+                                    )
+                                    as Appointment?;
                             widget.events.appointments!.removeAt(
                               widget.events.appointments!.indexOf(
                                 parentAppointment,
@@ -3737,8 +3743,7 @@ class _AppointmentEditorWebState extends State<AppointmentEditorWeb> {
                               CalendarDataSourceAction.add,
                               <Appointment>[parentAppointment],
                             );
-                            if (widget.selectedAppointment != null ||
-                                widget.newAppointment != null) {
+                            if (widget.selectedAppointment != null) {
                               if (widget.events.appointments!.isNotEmpty &&
                                   widget.events.appointments!.contains(
                                     widget.selectedAppointment,
@@ -3814,8 +3819,7 @@ class _AppointmentEditorWebState extends State<AppointmentEditorWeb> {
                             );
                             Navigator.pop(context);
                           } else {
-                            if (widget.selectedAppointment != null ||
-                                widget.newAppointment != null) {
+                            if (widget.selectedAppointment != null) {
                               if (widget.events.appointments!.isNotEmpty &&
                                   widget.events.appointments!.contains(
                                     widget.selectedAppointment,

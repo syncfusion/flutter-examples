@@ -4,8 +4,8 @@ import 'dart:math' as math;
 /// Package imports
 // ignore: depend_on_referenced_packages
 import 'package:collection/collection.dart';
-import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// DataGrid import
 // ignore: depend_on_referenced_packages

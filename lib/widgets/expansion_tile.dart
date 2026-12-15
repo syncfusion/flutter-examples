@@ -1,5 +1,5 @@
 ///Package import
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 const Duration _kExpand = Duration(milliseconds: 200);
 
@@ -157,8 +157,9 @@ class _ExpansionTileState extends State<CustomExpansionTile>
               title: Padding(
                 padding: const EdgeInsets.only(bottom: 5),
                 child: DefaultTextStyle(
-                  style: Theme.of(context).textTheme.titleMedium!
-                      .copyWith(color: _headerColor),
+                  style: Theme.of(
+                    context,
+                  ).textTheme.titleMedium!.copyWith(color: _headerColor),
                   child: widget.title!,
                 ),
               ),

@@ -2,9 +2,9 @@
 import 'dart:math';
 
 /// Package imports.
-import 'package:flutter/cupertino.dart';
-import 'package:flutter/material.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:flutter/scheduler.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Calendar import.
 import 'package:syncfusion_flutter_calendar/calendar.dart';
@@ -336,8 +336,9 @@ class GettingStartedCalendarState extends SampleViewState {
                   style: TextStyle(fontSize: 16.0, color: model.textColor),
                 ),
                 Theme(
-                  data: Theme.of(context)
-                      .copyWith(canvasColor: model.drawerBackgroundColor),
+                  data: Theme.of(
+                    context,
+                  ).copyWith(canvasColor: model.drawerBackgroundColor),
                   child: Container(
                     alignment: Alignment.centerLeft,
                     child: Transform.scale(
@@ -368,8 +369,9 @@ class GettingStartedCalendarState extends SampleViewState {
                 Container(
                   padding: EdgeInsets.zero,
                   child: Theme(
-                    data: Theme.of(context)
-                        .copyWith(canvasColor: model.drawerBackgroundColor),
+                    data: Theme.of(
+                      context,
+                    ).copyWith(canvasColor: model.drawerBackgroundColor),
                     child: Container(
                       alignment: Alignment.centerLeft,
                       child: Transform.scale(
@@ -403,8 +405,9 @@ class GettingStartedCalendarState extends SampleViewState {
                   ),
                 ),
                 Theme(
-                  data: Theme.of(context)
-                      .copyWith(canvasColor: model.drawerBackgroundColor),
+                  data: Theme.of(
+                    context,
+                  ).copyWith(canvasColor: model.drawerBackgroundColor),
                   child: Align(
                     alignment: Alignment.centerLeft,
                     child: Transform.scale(
@@ -437,8 +440,9 @@ class GettingStartedCalendarState extends SampleViewState {
                   ),
                 ),
                 Theme(
-                  data: Theme.of(context)
-                      .copyWith(canvasColor: model.drawerBackgroundColor),
+                  data: Theme.of(
+                    context,
+                  ).copyWith(canvasColor: model.drawerBackgroundColor),
                   child: Align(
                     alignment: Alignment.centerLeft,
                     child: Transform.scale(
@@ -469,8 +473,9 @@ class GettingStartedCalendarState extends SampleViewState {
                   ),
                 ),
                 Theme(
-                  data: Theme.of(context)
-                      .copyWith(canvasColor: model.drawerBackgroundColor),
+                  data: Theme.of(
+                    context,
+                  ).copyWith(canvasColor: model.drawerBackgroundColor),
                   child: Align(
                     alignment: Alignment.centerLeft,
                     child: Transform.scale(
@@ -512,7 +517,7 @@ class GettingStartedCalendarState extends SampleViewState {
                     value: _viewNavigationModeString,
                     items: _viewNavigationModeList.map((String value) {
                       return DropdownMenuItem<String>(
-                        value: (value != null) ? value : 'Snap',
+                        value: value,
                         child: Text(
                           value,
                           textAlign: TextAlign.center,
@@ -554,7 +559,7 @@ class GettingStartedCalendarState extends SampleViewState {
                                 : _numberOfDaysList)
                             .map((String value) {
                               return DropdownMenuItem<String>(
-                                value: (value != null) ? value : 'default',
+                                value: value,
                                 child: Text(
                                   value,
                                   textAlign: TextAlign.center,

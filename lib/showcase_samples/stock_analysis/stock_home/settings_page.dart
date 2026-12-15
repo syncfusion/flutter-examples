@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
 import '../enum.dart';
@@ -189,8 +189,9 @@ class _StockProfileSettingsPageState extends State<StockProfileSettingsPage> {
           children: [
             Text(
               'Basic Info',
-              style: Theme.of(context).textTheme.titleMedium
-                  ?.copyWith(color: Theme.of(context).colorScheme.onSurface),
+              style: Theme.of(context).textTheme.titleMedium?.copyWith(
+                color: Theme.of(context).colorScheme.onSurface,
+              ),
             ),
             const SizedBox(height: 16),
             _buildAvatarInfo(context),
@@ -262,8 +263,9 @@ class _StockProfileSettingsPageState extends State<StockProfileSettingsPage> {
           children: [
             Text(
               'Appearance',
-              style: Theme.of(context).textTheme.titleMedium
-                  ?.copyWith(color: Theme.of(context).colorScheme.onSurface),
+              style: Theme.of(context).textTheme.titleMedium?.copyWith(
+                color: Theme.of(context).colorScheme.onSurface,
+              ),
             ),
             const SizedBox(height: 16),
             Row(

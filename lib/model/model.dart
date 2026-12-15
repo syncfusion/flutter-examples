@@ -5,8 +5,8 @@ import 'dart:io' show Platform;
 /// Package imports
 import 'package:desktop_window/desktop_window.dart';
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Local import
 import '../model/web_view.dart';
@@ -705,12 +705,14 @@ Future<void> updateControlItems() async {
             );
             if (firstLevelSubItems[j].type == 'parent') {
               for (int k = 0; k < firstLevelSubItems[j].subItems!.length; k++) {
-                if (SubItem.fromJson(firstLevelSubItems[j].subItems![k])
-                            .platformsToHide ==
+                if (SubItem.fromJson(
+                          firstLevelSubItems[j].subItems![k],
+                        ).platformsToHide ==
                         null ||
                     _needToShow(
-                      SubItem.fromJson(firstLevelSubItems[j].subItems![k])
-                          .platformsToHide,
+                      SubItem.fromJson(
+                        firstLevelSubItems[j].subItems![k],
+                      ).platformsToHide,
                     )) {
                   secondLevelSubItems.add(
                     SubItem.fromJson(firstLevelSubItems[j].subItems![k]),
@@ -806,12 +808,14 @@ Future<void> updateControlItems() async {
                   k < firstLevelSubItems[j].subItems!.length;
                   k++
                 ) {
-                  if (SubItem.fromJson(firstLevelSubItems[j].subItems![k])
-                              .platformsToHide ==
+                  if (SubItem.fromJson(
+                            firstLevelSubItems[j].subItems![k],
+                          ).platformsToHide ==
                           null ||
                       _needToShow(
-                        SubItem.fromJson(firstLevelSubItems[j].subItems![k])
-                            .platformsToHide,
+                        SubItem.fromJson(
+                          firstLevelSubItems[j].subItems![k],
+                        ).platformsToHide,
                       )) {
                     secondLevelSubItems.add(
                       SubItem.fromJson(firstLevelSubItems[j].subItems![k]),

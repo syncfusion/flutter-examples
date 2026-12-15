@@ -1,5 +1,5 @@
 ///Package import
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Core theme import
 // ignore: depend_on_referenced_packages
@@ -42,10 +42,11 @@ class _GettingStartedPdfViewerState extends SampleViewState {
   Widget build(BuildContext context) {
     return Scaffold(
       body: FutureBuilder(
-        future: Future<dynamic>.delayed(const Duration(milliseconds: 200))
-            .then((dynamic value) {
-              _canShowPdf = true;
-            }),
+        future: Future<dynamic>.delayed(const Duration(milliseconds: 200)).then(
+          (dynamic value) {
+            _canShowPdf = true;
+          },
+        ),
         builder: (BuildContext context, AsyncSnapshot<Object?> snapshot) {
           if (_canShowPdf) {
             return SfPdfViewerTheme(

@@ -1,10 +1,9 @@
 /// Dart imports.
 import 'dart:math';
 
-import 'package:flutter/material.dart';
-
 /// Package import.
 import 'package:intl/intl.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Chart import.
 import 'package:syncfusion_flutter_charts/charts.dart';
@@ -92,7 +91,7 @@ class _DefaultCrossHairState extends SampleViewState {
             value: _selectedLineType,
             items: _lineTypeList.map((String value) {
               return DropdownMenuItem<String>(
-                value: (value != null) ? value : 'both',
+                value: value,
                 child: Text(value, style: TextStyle(color: model.textColor)),
               );
             }).toList(),

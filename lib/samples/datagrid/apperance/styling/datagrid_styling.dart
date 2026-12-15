@@ -1,7 +1,7 @@
 /// Package imports
 // ignore_for_file: depend_on_referenced_packages
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 ///Core theme import
 import 'package:syncfusion_flutter_core/theme.dart';
@@ -283,7 +283,7 @@ class _StylingDataGridState extends SampleViewState {
                 value: _gridLinesVisibility,
                 items: _encoding.map((String value) {
                   return DropdownMenuItem<String>(
-                    value: (value != null) ? value : 'none',
+                    value: value,
                     child: Text(
                       value,
                       textAlign: TextAlign.center,

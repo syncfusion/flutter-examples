@@ -1,7 +1,7 @@
 import 'dart:math' show pow;
 
 import 'package:flutter/foundation.dart' show kIsWeb;
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Treemap import.
 import 'package:syncfusion_flutter_treemap/treemap.dart';
@@ -1693,8 +1693,9 @@ class _TreemapDrilldownSampleState extends SampleViewState
         padding: const EdgeInsets.only(left: 4.0, top: 4.0, right: 4),
         child: Text(
           tile.group,
-          style: Theme.of(context).textTheme.bodySmall!
-              .copyWith(fontSize: 11, color: color),
+          style: Theme.of(
+            context,
+          ).textTheme.bodySmall!.copyWith(fontSize: 11, color: color),
           overflow: TextOverflow.ellipsis,
         ),
       ),

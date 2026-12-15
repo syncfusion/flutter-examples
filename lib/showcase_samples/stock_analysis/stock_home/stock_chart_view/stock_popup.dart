@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
 import '../../enum.dart';
@@ -370,8 +370,9 @@ class StockResponsiveDropdown<T extends Enum> extends StatelessWidget {
     if (selectedType != null) {
       switch (selectedType.runtimeType) {
         case DateRange:
-          return _formatDateRangeName(selectedType as DateRange)
-              .capitalizeFirst();
+          return _formatDateRangeName(
+            selectedType as DateRange,
+          ).capitalizeFirst();
         case SeriesType:
           return _formatSeriesName(selectedType as SeriesType);
         default:

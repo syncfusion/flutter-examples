@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Custom business object class which contains properties to hold the detailed
 /// information about the team which will be rendered in datagrid.

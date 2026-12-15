@@ -1,5 +1,5 @@
 /// Flutter package import
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Slider import
 import 'package:syncfusion_flutter_sliders/sliders.dart';

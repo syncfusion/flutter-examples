@@ -1,5 +1,5 @@
 ///Package import
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Collection of left, right or up, down icon buttons with text widget
 class CustomDirectionalButtons extends StatefulWidget {

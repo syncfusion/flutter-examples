@@ -1,6 +1,6 @@
 /// Package imports
-import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Datagrid imports
 // ignore: depend_on_referenced_packages
@@ -236,7 +236,7 @@ class _ColumnSizingDataGridState extends SampleViewState {
                           value: _columnWidthMode,
                           items: _encoding.map((String value) {
                             return DropdownMenuItem<String>(
-                              value: (value != null) ? value : 'none',
+                              value: value,
                               child: Text(
                                 value,
                                 textAlign: TextAlign.center,

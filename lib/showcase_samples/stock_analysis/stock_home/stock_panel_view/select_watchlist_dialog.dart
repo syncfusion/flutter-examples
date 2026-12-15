@@ -1,6 +1,6 @@
 // flutter_examples/lib/showcase_samples/stock_analysis/stock_home/stock_panel_view/select_watchlist_dialog.dart
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
 import '../../dialogs/mobile_dialog.dart';
@@ -83,8 +83,9 @@ class _SelectWatchlistDialogState extends State<SelectWatchlistDialog> {
       children: [
         Text(
           'Add $stockName to Watchlist',
-          style: Theme.of(context).textTheme.titleLarge
-              ?.copyWith(color: colorScheme.onSurface),
+          style: Theme.of(
+            context,
+          ).textTheme.titleLarge?.copyWith(color: colorScheme.onSurface),
           overflow: TextOverflow.ellipsis,
         ),
         buildCloseIconButton(context, () {
@@ -100,8 +101,9 @@ class _SelectWatchlistDialogState extends State<SelectWatchlistDialog> {
 
     return Text(
       'Select Watchlist',
-      style: Theme.of(context).textTheme.titleMedium
-          ?.copyWith(color: colorScheme.onSurface),
+      style: Theme.of(
+        context,
+      ).textTheme.titleMedium?.copyWith(color: colorScheme.onSurface),
     );
   }
 

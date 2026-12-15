@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../data_processing/goal_handler.dart'
     if (dart.library.html) '../data_processing/goal_web_handler.dart';

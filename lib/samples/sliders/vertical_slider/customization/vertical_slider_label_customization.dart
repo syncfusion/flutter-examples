@@ -1,7 +1,7 @@
 ///flutter package import
-import 'package:flutter/material.dart';
 // ignore: depend_on_referenced_packages
 import 'package:intl/intl.dart';
+import 'package:material_ui/material_ui.dart';
 
 ///Core theme import
 // ignore: depend_on_referenced_packages
@@ -200,7 +200,7 @@ class _VerticalSliderLabelCustomizationState extends SampleViewState {
                     value: _selectedLabelPlacementType,
                     items: _labelpositionList.map((String value) {
                       return DropdownMenuItem<String>(
-                        value: (value != null) ? value : 'on ticks',
+                        value: value,
                         child: Text(
                           value,
                           style: TextStyle(color: model.textColor),
@@ -239,7 +239,7 @@ class _VerticalSliderLabelCustomizationState extends SampleViewState {
                     value: _selectedType,
                     items: _edgeList!.map((String value) {
                       return DropdownMenuItem<String>(
-                        value: (value != null) ? value : 'inside',
+                        value: value,
                         child: Text(
                           value,
                           style: TextStyle(color: model.textColor),
