@@ -1,14 +1,13 @@
 import 'dart:io';
 
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:syncfusion_flutter_pdf/pdf.dart';
 import 'package:syncfusion_flutter_pdfviewer/pdfviewer.dart';
 
 import '../../model/sample_view.dart';
-
 import '../pdf/helper/save_file_mobile.dart'
     if (dart.library.js_interop) '../pdf/helper/save_file_web.dart';
 
@@ -78,17 +77,17 @@ class _FormFillingPdfViewerState extends SampleViewState {
                       child: Tooltip(
                         decoration: _useMaterial3
                             ? BoxDecoration(
-                                color: Theme.of(context)
-                                    .colorScheme
-                                    .inverseSurface,
+                                color: Theme.of(
+                                  context,
+                                ).colorScheme.inverseSurface,
                                 borderRadius: BorderRadius.circular(4),
                               )
                             : null,
                         textStyle: _useMaterial3
                             ? TextStyle(
-                                color: Theme.of(context)
-                                    .colorScheme
-                                    .onInverseSurface,
+                                color: Theme.of(
+                                  context,
+                                ).colorScheme.onInverseSurface,
                                 fontSize: 14,
                               )
                             : null,
@@ -146,17 +145,17 @@ class _FormFillingPdfViewerState extends SampleViewState {
                       child: Tooltip(
                         decoration: _useMaterial3
                             ? BoxDecoration(
-                                color: Theme.of(context)
-                                    .colorScheme
-                                    .inverseSurface,
+                                color: Theme.of(
+                                  context,
+                                ).colorScheme.inverseSurface,
                                 borderRadius: BorderRadius.circular(4),
                               )
                             : null,
                         textStyle: _useMaterial3
                             ? TextStyle(
-                                color: Theme.of(context)
-                                    .colorScheme
-                                    .onInverseSurface,
+                                color: Theme.of(
+                                  context,
+                                ).colorScheme.onInverseSurface,
                                 fontSize: 14,
                               )
                             : null,
@@ -218,17 +217,17 @@ class _FormFillingPdfViewerState extends SampleViewState {
                       child: Tooltip(
                         decoration: _useMaterial3
                             ? BoxDecoration(
-                                color: Theme.of(context)
-                                    .colorScheme
-                                    .inverseSurface,
+                                color: Theme.of(
+                                  context,
+                                ).colorScheme.inverseSurface,
                                 borderRadius: BorderRadius.circular(4),
                               )
                             : null,
                         textStyle: _useMaterial3
                             ? TextStyle(
-                                color: Theme.of(context)
-                                    .colorScheme
-                                    .onInverseSurface,
+                                color: Theme.of(
+                                  context,
+                                ).colorScheme.onInverseSurface,
                                 fontSize: 14,
                               )
                             : null,
@@ -282,17 +281,17 @@ class _FormFillingPdfViewerState extends SampleViewState {
                       child: Tooltip(
                         decoration: _useMaterial3
                             ? BoxDecoration(
-                                color: Theme.of(context)
-                                    .colorScheme
-                                    .inverseSurface,
+                                color: Theme.of(
+                                  context,
+                                ).colorScheme.inverseSurface,
                                 borderRadius: BorderRadius.circular(4),
                               )
                             : null,
                         textStyle: _useMaterial3
                             ? TextStyle(
-                                color: Theme.of(context)
-                                    .colorScheme
-                                    .onInverseSurface,
+                                color: Theme.of(
+                                  context,
+                                ).colorScheme.onInverseSurface,
                                 fontSize: 14,
                               )
                             : null,
@@ -343,17 +342,17 @@ class _FormFillingPdfViewerState extends SampleViewState {
                       child: Tooltip(
                         decoration: _useMaterial3
                             ? BoxDecoration(
-                                color: Theme.of(context)
-                                    .colorScheme
-                                    .inverseSurface,
+                                color: Theme.of(
+                                  context,
+                                ).colorScheme.inverseSurface,
                                 borderRadius: BorderRadius.circular(4),
                               )
                             : null,
                         textStyle: _useMaterial3
                             ? TextStyle(
-                                color: Theme.of(context)
-                                    .colorScheme
-                                    .onInverseSurface,
+                                color: Theme.of(
+                                  context,
+                                ).colorScheme.onInverseSurface,
                                 fontSize: 14,
                               )
                             : null,

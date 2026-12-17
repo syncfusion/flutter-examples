@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class DashboardNotifier extends ChangeNotifier {
   String _financialOverviewType = 'Income';

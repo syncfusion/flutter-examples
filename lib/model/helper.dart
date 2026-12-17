@@ -2,10 +2,10 @@
 import 'dart:io' show Platform;
 
 /// Package imports
-import 'package:flutter/cupertino.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/gestures.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 /// Local imports
@@ -19,10 +19,8 @@ import 'sample_view.dart';
 final WebMetaTagUpdate metaTagUpdate = WebMetaTagUpdate();
 
 /// Callback for changing the theme.
-typedef ChangeThemeCallback = void Function(
-  bool isMaterial3,
-  Brightness brightness,
-);
+typedef ChangeThemeCallback =
+    void Function(bool isMaterial3, Brightness brightness);
 
 /// The index of the selected palette color.
 int selectedColorPaletteIndex = 0;
@@ -881,7 +879,7 @@ Widget _buildCompanyLogoAndAppVersion(SampleModel model) {
         Align(
           alignment: Alignment.bottomCenter,
           child: Text(
-            'Version 35.1.37',
+            'Version 28.1.33',
             style: TextStyle(
               color: model.drawerTextIconColor,
               fontSize: 12,
@@ -974,7 +972,7 @@ Widget buildFooter(BuildContext context, SampleModel model) {
             Container(
               padding: const EdgeInsets.only(top: 10),
               child: Text(
-                'Copyright © 2001 - 2026 Syncfusion® Inc.',
+                'Copyright © 2001 - 2025 Syncfusion® Inc.',
                 style: TextStyle(
                   color: model.themeData.colorScheme.onSurfaceVariant,
                   fontSize: 12,

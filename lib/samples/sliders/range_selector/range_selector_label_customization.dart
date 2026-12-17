@@ -3,9 +3,10 @@
 
 import 'dart:math';
 
-///Package imports
-import 'package:flutter/material.dart';
 import 'package:intl/intl.dart' hide TextDirection;
+
+///Package imports
+import 'package:material_ui/material_ui.dart';
 
 ///Chart import
 import 'package:syncfusion_flutter_charts/charts.dart' hide LabelPlacement;
@@ -1291,16 +1292,17 @@ class _RangeSelectorLabelCustomizationState extends SampleViewState
                             return RangeSelectorLabel(
                               text: labelStyleText,
                               textStyle: (isStartIndex || isEndIndex)
-                                  ? Theme.of(context).textTheme.bodySmall!
-                                        .copyWith(
-                                          color: const Color.fromRGBO(
-                                            255,
-                                            125,
-                                            30,
-                                            1,
-                                          ),
-                                          fontWeight: FontWeight.bold,
-                                        )
+                                  ? Theme.of(
+                                      context,
+                                    ).textTheme.bodySmall!.copyWith(
+                                      color: const Color.fromRGBO(
+                                        255,
+                                        125,
+                                        30,
+                                        1,
+                                      ),
+                                      fontWeight: FontWeight.bold,
+                                    )
                                   : textStyle,
                             );
                           },
@@ -1365,7 +1367,7 @@ class _RangeSelectorLabelCustomizationState extends SampleViewState
                     value: _selectedLabelPlacementType,
                     items: _labelpositionList.map((String value) {
                       return DropdownMenuItem<String>(
-                        value: (value != null) ? value : 'onTicks',
+                        value: value,
                         child: Text(
                           value,
                           style: TextStyle(color: model.textColor),
@@ -1404,7 +1406,7 @@ class _RangeSelectorLabelCustomizationState extends SampleViewState
                     value: _selectedType,
                     items: _edgeList!.map((String value) {
                       return DropdownMenuItem<String>(
-                        value: (value != null) ? value : 'auto',
+                        value: value,
                         child: Text(
                           value,
                           style: TextStyle(color: model.textColor),

@@ -1,5 +1,5 @@
 /// Flutter package imports
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Gauge imports
 import 'package:syncfusion_flutter_gauges/gauges.dart';
@@ -74,7 +74,7 @@ class _MarkerPointerExampleState extends SampleViewState {
                   value: _selectedMarkerType,
                   items: _markerTypes.map((String value) {
                     return DropdownMenuItem<String>(
-                      value: (value != null) ? value : 'invertedTriangle',
+                      value: value,
                       child: Text(
                         value,
                         style: TextStyle(color: model.textColor),

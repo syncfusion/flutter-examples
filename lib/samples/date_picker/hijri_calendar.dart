@@ -1,7 +1,7 @@
 /// Package import.
-import 'package:flutter/cupertino.dart';
-import 'package:flutter/material.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:flutter/scheduler.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// core import.
 // ignore: depend_on_referenced_packages
@@ -319,7 +319,7 @@ class _HijriDatePickerState extends SampleViewState {
                   value: _viewModeString,
                   items: _viewModeList.map((String value) {
                     return DropdownMenuItem<String>(
-                      value: (value != null) ? value : 'month',
+                      value: value,
                       child: Text(
                         value,
                         textAlign: TextAlign.center,
@@ -359,7 +359,7 @@ class _HijriDatePickerState extends SampleViewState {
                   value: _selectionModeString,
                   items: _selectionModeList.map((String value) {
                     return DropdownMenuItem<String>(
-                      value: (value != null) ? value : 'extendableRange',
+                      value: value,
                       child: Text(
                         value,
                         textAlign: TextAlign.center,
@@ -400,7 +400,7 @@ class _HijriDatePickerState extends SampleViewState {
                         value: _selectionDirectionString,
                         items: _selectionDirectionList.map((String value) {
                           return DropdownMenuItem<String>(
-                            value: (value != null) ? value : 'both',
+                            value: value,
                             child: Text(
                               value,
                               textAlign: TextAlign.center,
@@ -454,8 +454,9 @@ class _HijriDatePickerState extends SampleViewState {
                   style: TextStyle(fontSize: 16.0, color: model.textColor),
                 ),
                 Theme(
-                  data: Theme.of(context)
-                      .copyWith(canvasColor: model.drawerBackgroundColor),
+                  data: Theme.of(
+                    context,
+                  ).copyWith(canvasColor: model.drawerBackgroundColor),
                   child: Transform.scale(
                     scale: 0.8,
                     child: CupertinoSwitch(
@@ -485,8 +486,9 @@ class _HijriDatePickerState extends SampleViewState {
                   style: TextStyle(fontSize: 16.0, color: model.textColor),
                 ),
                 Theme(
-                  data: Theme.of(context)
-                      .copyWith(canvasColor: model.drawerBackgroundColor),
+                  data: Theme.of(
+                    context,
+                  ).copyWith(canvasColor: model.drawerBackgroundColor),
                   child: Transform.scale(
                     scale: 0.8,
                     child: CupertinoSwitch(
@@ -516,8 +518,9 @@ class _HijriDatePickerState extends SampleViewState {
                   style: TextStyle(fontSize: 16.0, color: model.textColor),
                 ),
                 Theme(
-                  data: Theme.of(context)
-                      .copyWith(canvasColor: model.drawerBackgroundColor),
+                  data: Theme.of(
+                    context,
+                  ).copyWith(canvasColor: model.drawerBackgroundColor),
                   child: Transform.scale(
                     scale: 0.8,
                     child: CupertinoSwitch(
@@ -547,8 +550,9 @@ class _HijriDatePickerState extends SampleViewState {
                   style: TextStyle(fontSize: 16.0, color: model.textColor),
                 ),
                 Theme(
-                  data: Theme.of(context)
-                      .copyWith(canvasColor: model.drawerBackgroundColor),
+                  data: Theme.of(
+                    context,
+                  ).copyWith(canvasColor: model.drawerBackgroundColor),
                   child: Transform.scale(
                     scale: 0.8,
                     child: CupertinoSwitch(
@@ -576,8 +580,9 @@ class _HijriDatePickerState extends SampleViewState {
                   style: TextStyle(fontSize: 16.0, color: model.textColor),
                 ),
                 Theme(
-                  data: Theme.of(context)
-                      .copyWith(canvasColor: model.drawerBackgroundColor),
+                  data: Theme.of(
+                    context,
+                  ).copyWith(canvasColor: model.drawerBackgroundColor),
                   child: Transform.scale(
                     scale: 0.8,
                     child: CupertinoSwitch(
@@ -607,8 +612,9 @@ class _HijriDatePickerState extends SampleViewState {
                   style: TextStyle(fontSize: 16.0, color: model.textColor),
                 ),
                 Theme(
-                  data: Theme.of(context)
-                      .copyWith(canvasColor: model.drawerBackgroundColor),
+                  data: Theme.of(
+                    context,
+                  ).copyWith(canvasColor: model.drawerBackgroundColor),
                   child: Transform.scale(
                     scale: 0.8,
                     child: CupertinoSwitch(

@@ -2,8 +2,8 @@
 // Handles stock browsing, filtering, and watchlist management
 // Provides tabbed interface for viewing all stocks and user watchlists
 
-import 'package:flutter/material.dart';
 import 'package:flutter_svg/svg.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
 import '../../enum.dart';

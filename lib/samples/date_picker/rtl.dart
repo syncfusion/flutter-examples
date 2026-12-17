@@ -1,5 +1,5 @@
 /// Package import.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Date picker import.
 import 'package:syncfusion_flutter_datepicker/datepicker.dart';

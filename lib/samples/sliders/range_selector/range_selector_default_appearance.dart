@@ -1,8 +1,8 @@
 ///Package imports
+import 'package:intl/intl.dart';
 // ignore_for_file: depend_on_referenced_packages
 
-import 'package:flutter/material.dart';
-import 'package:intl/intl.dart';
+import 'package:material_ui/material_ui.dart';
 
 ///Chart import
 import 'package:syncfusion_flutter_charts/charts.dart' hide LabelPlacement;
@@ -83,13 +83,15 @@ class _DefaultRangeSelectorPageState extends SampleViewState {
         startRate = chartData[i].y!.toDouble();
       }
       if (chartData[i].x.isAfter(
-            //ignore: avoid_as
-            (values.start as DateTime).subtract(const Duration(hours: 12)),
-          ) as bool &&
+                //ignore: avoid_as
+                (values.start as DateTime).subtract(const Duration(hours: 12)),
+              )
+              as bool &&
           chartData[i].x.isBefore(
-            //ignore: avoid_as
-            (values.end as DateTime).add(const Duration(hours: 12)),
-          ) as bool) {
+                //ignore: avoid_as
+                (values.end as DateTime).add(const Duration(hours: 12)),
+              )
+              as bool) {
         dataCount++;
         totalData += chartData[i].y!;
       }
@@ -224,8 +226,9 @@ class _DefaultRangeSelectorPageState extends SampleViewState {
                 height: 25,
                 child: Text(
                   'Average rate   :   ' +
-                      _getAverageInflationRate(rangeController)
-                          .toStringAsFixed(2) +
+                      _getAverageInflationRate(
+                        rangeController,
+                      ).toStringAsFixed(2) +
                       '%',
                   style: const TextStyle(fontSize: 18),
                 ),

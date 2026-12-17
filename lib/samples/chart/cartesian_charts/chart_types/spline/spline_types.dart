@@ -1,5 +1,5 @@
 /// Package import.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Chart import.
 import 'package:syncfusion_flutter_charts/charts.dart';
@@ -92,7 +92,7 @@ class _SplineTypesState extends SampleViewState {
                 value: _selectedSplineType,
                 items: _splineList!.map((String value) {
                   return DropdownMenuItem<String>(
-                    value: (value != null) ? value : 'natural',
+                    value: value,
                     child: Text(
                       value,
                       style: TextStyle(color: model.textColor),

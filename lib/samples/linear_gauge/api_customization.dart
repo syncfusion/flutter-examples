@@ -1,5 +1,5 @@
 // Flutter package imports
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Gauge imports
 import 'package:syncfusion_flutter_gauges/gauges.dart';
@@ -292,7 +292,7 @@ class _ApiCustomizationState extends SampleViewState {
                       value: _shapePointerPosition,
                       items: _pointerPositions.map((String value) {
                         return DropdownMenuItem<String>(
-                          value: (value != null) ? value : 'outside',
+                          value: value,
                           child: Text(
                             value,
                             style: const TextStyle(fontSize: 14),
@@ -331,7 +331,7 @@ class _ApiCustomizationState extends SampleViewState {
                       value: _barPointerPosition,
                       items: _pointerPositions.map((String value) {
                         return DropdownMenuItem<String>(
-                          value: (value != null) ? value : 'outside',
+                          value: value,
                           child: Text(
                             value,
                             style: const TextStyle(fontSize: 14),
@@ -370,7 +370,7 @@ class _ApiCustomizationState extends SampleViewState {
                       value: _rangePointerPosition,
                       items: _pointerPositions.map((String value) {
                         return DropdownMenuItem<String>(
-                          value: (value != null) ? value : 'outside',
+                          value: value,
                           child: Text(
                             value,
                             style: const TextStyle(fontSize: 14),

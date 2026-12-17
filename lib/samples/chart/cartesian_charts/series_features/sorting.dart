@@ -1,5 +1,5 @@
 /// Package imports.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Chart import.
 import 'package:syncfusion_flutter_charts/charts.dart';
@@ -84,7 +84,7 @@ class _SortingDefaultState extends SampleViewState {
           value: _selectedType,
           items: _labelList!.map((String value) {
             return DropdownMenuItem<String>(
-              value: (value != null) ? value : 'y',
+              value: value,
               child: Text(value, style: TextStyle(color: model.textColor)),
             );
           }).toList(),
@@ -113,7 +113,7 @@ class _SortingDefaultState extends SampleViewState {
           value: _selectedSortType,
           items: _sortList!.map((String value) {
             return DropdownMenuItem<String>(
-              value: (value != null) ? value : 'none',
+              value: value,
               child: Text(value, style: TextStyle(color: model.textColor)),
             );
           }).toList(),

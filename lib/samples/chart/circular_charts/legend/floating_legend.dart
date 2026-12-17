@@ -1,5 +1,5 @@
 /// Package import.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Chart import.
 import 'package:syncfusion_flutter_charts/charts.dart';
@@ -86,7 +86,7 @@ class _CircularFloatingLegendState extends SampleViewState {
           value: _selectedPosition,
           items: _position!.map((String value) {
             return DropdownMenuItem<String>(
-              value: (value != null) ? value : 'left',
+              value: value,
               child: Text(value, style: TextStyle(color: model.textColor)),
             );
           }).toList(),

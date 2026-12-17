@@ -1,5 +1,5 @@
 /// Package import.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Date picker import.
 import 'package:syncfusion_flutter_datepicker/datepicker.dart';
@@ -61,7 +61,7 @@ class _VerticalCalendarPickerState extends SampleViewState {
                     value: _navigationModeString,
                     items: _navigationModeList.map((String value) {
                       return DropdownMenuItem<String>(
-                        value: (value != null) ? value : 'scroll',
+                        value: value,
                         child: Text(
                           value,
                           textAlign: TextAlign.center,

@@ -1,6 +1,6 @@
 /// Package import.
-import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Core import.
 // ignore: depend_on_referenced_packages

@@ -1,8 +1,8 @@
 /// Package imports.
-import 'package:flutter/cupertino.dart';
-import 'package:flutter/material.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:flutter/scheduler.dart';
 import 'package:intl/intl.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Date picker imports.
 import 'package:syncfusion_flutter_datepicker/datepicker.dart';
@@ -327,7 +327,7 @@ class _GettingStartedDatePickerState extends SampleViewState {
                     value: _viewModeString,
                     items: _viewModeList.map((String value) {
                       return DropdownMenuItem<String>(
-                        value: (value != null) ? value : 'month',
+                        value: value,
                         child: Text(
                           value,
                           textAlign: TextAlign.center,
@@ -371,7 +371,7 @@ class _GettingStartedDatePickerState extends SampleViewState {
                     value: _selectionModeString,
                     items: _selectionModeList.map((String value) {
                       return DropdownMenuItem<String>(
-                        value: (value != null) ? value : 'extendableRange',
+                        value: value,
                         child: Text(
                           value,
                           textAlign: TextAlign.center,
@@ -415,7 +415,7 @@ class _GettingStartedDatePickerState extends SampleViewState {
                           value: _selectionDirectionString,
                           items: _selectionDirectionList.map((String value) {
                             return DropdownMenuItem<String>(
-                              value: (value != null) ? value : 'both',
+                              value: value,
                               child: Text(
                                 value,
                                 textAlign: TextAlign.center,
@@ -476,8 +476,9 @@ class _GettingStartedDatePickerState extends SampleViewState {
                 Container(
                   padding: EdgeInsets.zero,
                   child: Theme(
-                    data: Theme.of(context)
-                        .copyWith(canvasColor: model.drawerBackgroundColor),
+                    data: Theme.of(
+                      context,
+                    ).copyWith(canvasColor: model.drawerBackgroundColor),
                     child: Container(
                       alignment: Alignment.centerLeft,
                       child: Transform.scale(
@@ -513,8 +514,9 @@ class _GettingStartedDatePickerState extends SampleViewState {
                 Container(
                   padding: EdgeInsets.zero,
                   child: Theme(
-                    data: Theme.of(context)
-                        .copyWith(canvasColor: model.drawerBackgroundColor),
+                    data: Theme.of(
+                      context,
+                    ).copyWith(canvasColor: model.drawerBackgroundColor),
                     child: Container(
                       alignment: Alignment.centerLeft,
                       child: Transform.scale(
@@ -550,8 +552,9 @@ class _GettingStartedDatePickerState extends SampleViewState {
                 Container(
                   padding: EdgeInsets.zero,
                   child: Theme(
-                    data: Theme.of(context)
-                        .copyWith(canvasColor: model.drawerBackgroundColor),
+                    data: Theme.of(
+                      context,
+                    ).copyWith(canvasColor: model.drawerBackgroundColor),
                     child: Container(
                       alignment: Alignment.centerLeft,
                       child: Transform.scale(
@@ -587,8 +590,9 @@ class _GettingStartedDatePickerState extends SampleViewState {
                 Container(
                   padding: EdgeInsets.zero,
                   child: Theme(
-                    data: Theme.of(context)
-                        .copyWith(canvasColor: model.drawerBackgroundColor),
+                    data: Theme.of(
+                      context,
+                    ).copyWith(canvasColor: model.drawerBackgroundColor),
                     child: Container(
                       alignment: Alignment.centerLeft,
                       child: Transform.scale(
@@ -622,8 +626,9 @@ class _GettingStartedDatePickerState extends SampleViewState {
                 Container(
                   padding: EdgeInsets.zero,
                   child: Theme(
-                    data: Theme.of(context)
-                        .copyWith(canvasColor: model.drawerBackgroundColor),
+                    data: Theme.of(
+                      context,
+                    ).copyWith(canvasColor: model.drawerBackgroundColor),
                     child: Container(
                       alignment: Alignment.centerLeft,
                       child: Transform.scale(
@@ -662,8 +667,9 @@ class _GettingStartedDatePickerState extends SampleViewState {
                 Container(
                   padding: EdgeInsets.zero,
                   child: Theme(
-                    data: Theme.of(context)
-                        .copyWith(canvasColor: model.drawerBackgroundColor),
+                    data: Theme.of(
+                      context,
+                    ).copyWith(canvasColor: model.drawerBackgroundColor),
                     child: Container(
                       alignment: Alignment.centerLeft,
                       child: Transform.scale(
@@ -701,8 +707,9 @@ class _GettingStartedDatePickerState extends SampleViewState {
                 Container(
                   padding: EdgeInsets.zero,
                   child: Theme(
-                    data: Theme.of(context)
-                        .copyWith(canvasColor: model.drawerBackgroundColor),
+                    data: Theme.of(
+                      context,
+                    ).copyWith(canvasColor: model.drawerBackgroundColor),
                     child: Container(
                       alignment: Alignment.centerLeft,
                       child: Transform.scale(

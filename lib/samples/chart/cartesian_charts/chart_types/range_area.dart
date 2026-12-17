@@ -1,9 +1,10 @@
 /// Dart import.
 import 'dart:math';
 
-/// Package import.
-import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
+
+/// Package import.
+import 'package:material_ui/material_ui.dart';
 
 /// Chart import.
 import 'package:syncfusion_flutter_charts/charts.dart';

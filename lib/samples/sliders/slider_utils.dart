@@ -1,5 +1,5 @@
 ///Package import
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Renders a given fixed size widget
 Widget get columnSpacing40 {

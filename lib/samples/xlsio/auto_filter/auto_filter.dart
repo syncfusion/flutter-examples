@@ -1,5 +1,5 @@
 ///Package imports
-import 'package:flutter/material.dart' as material;
+import 'package:material_ui/material_ui.dart' as material;
 
 ///XlsIO import
 // ignore: depend_on_referenced_packages
@@ -79,7 +79,7 @@ class _AutoFilterXlsIOState extends SampleViewState {
                     value: _selectMode,
                     items: _modeType!.map((String value) {
                       return material.DropdownMenuItem<String>(
-                        value: (value != null) ? value : 'Text filter',
+                        value: value,
                         child: material.Padding(
                           padding: const material.EdgeInsets.only(
                             left: 5,

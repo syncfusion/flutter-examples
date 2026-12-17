@@ -1,5 +1,5 @@
 /// Package import.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Chart import.
 import 'package:syncfusion_flutter_charts/charts.dart';
@@ -105,7 +105,7 @@ class _RangePaddingViewState extends SampleViewState {
                     value: _selectedRangeTypeX,
                     items: _rangePaddingTypeX!.map((String value) {
                       return DropdownMenuItem<String>(
-                        value: (value != null) ? value : 'auto',
+                        value: value,
                         child: Text(
                           value,
                           style: TextStyle(color: model.textColor),
@@ -146,7 +146,7 @@ class _RangePaddingViewState extends SampleViewState {
                     value: _selectedRangeTypeY,
                     items: _rangePaddingTypeY!.map((String value) {
                       return DropdownMenuItem<String>(
-                        value: (value != null) ? value : 'auto',
+                        value: value,
                         child: Text(
                           value,
                           style: TextStyle(color: model.textColor),

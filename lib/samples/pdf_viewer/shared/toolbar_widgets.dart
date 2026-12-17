@@ -1,6 +1,6 @@
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
 import 'package:intl/intl.dart' show NumberFormat;
+import 'package:material_ui/material_ui.dart';
 // ignore: depend_on_referenced_packages
 import 'package:syncfusion_flutter_core/theme.dart';
 import 'package:syncfusion_flutter_pdf/pdf.dart';
@@ -766,11 +766,15 @@ class TextSearchOverlayState extends State<TextSearchOverlay> {
                   Padding(
                     padding: widget.textDirection == TextDirection.rtl
                         ? EdgeInsets.only(
-                            right: _useMaterial3 ? 32 : 8, // x position of clear button in search menu
+                            right: _useMaterial3
+                                ? 32
+                                : 8, // x position of clear button in search menu
                             top: 8, // y position of clear button in search menu
                           )
                         : EdgeInsets.only(
-                            left: _useMaterial3 ? 32 : 8, // x position of clear button in search menu
+                            left: _useMaterial3
+                                ? 32
+                                : 8, // x position of clear button in search menu
                             top: 8, // y position of clear button in search menu
                           ),
                     child: SizedBox(
@@ -822,7 +826,9 @@ class TextSearchOverlayState extends State<TextSearchOverlay> {
                             ),
                       child: SizedBox(
                         width: _useMaterial3 ? 297 : null,
-                        height: _useMaterial3 ? 40 : null, // height of search text field in search menu
+                        height: _useMaterial3
+                            ? 40
+                            : null, // height of search text field in search menu
                         child: TextFormField(
                           focusNode: _focusNode,
                           controller: _editingController,
@@ -876,8 +882,9 @@ class TextSearchOverlayState extends State<TextSearchOverlay> {
                                 : 'Find in document',
                             hintStyle: TextStyle(
                               color: _isLight
-                                  ? const Color(0x00000000)
-                                        .withValues(alpha: 0.34)
+                                  ? const Color(
+                                      0x00000000,
+                                    ).withValues(alpha: 0.34)
                                   : const Color(0xFF949494),
                               fontSize: 15,
                               fontFamily: 'Roboto',
@@ -896,8 +903,12 @@ class TextSearchOverlayState extends State<TextSearchOverlay> {
                                             top: 15,
                                           ),
                                     child: SizedBox(
-                                      height: _useMaterial3 ? 18 : 14.57, // height of search button in search menu
-                                      width: _useMaterial3 ? 18 : 14.57, // width of search button in search menu
+                                      height: _useMaterial3
+                                          ? 18
+                                          : 14.57, // height of search button in search menu
+                                      width: _useMaterial3
+                                          ? 18
+                                          : 14.57, // width of search button in search menu
                                       child: RawMaterialButton(
                                         onPressed: () {
                                           setState(() {
@@ -928,8 +939,12 @@ class TextSearchOverlayState extends State<TextSearchOverlay> {
                                             top: 18,
                                           ),
                                     child: SizedBox(
-                                      height: _useMaterial3 ? 18 : 14.57, // height of clear search button
-                                      width: _useMaterial3 ? 18 : 14.57, // width of clear search button
+                                      height: _useMaterial3
+                                          ? 18
+                                          : 14.57, // height of clear search button
+                                      width: _useMaterial3
+                                          ? 18
+                                          : 14.57, // width of clear search button
                                       child: RawMaterialButton(
                                         onPressed: () {
                                           setState(() {
@@ -1176,9 +1191,9 @@ class TextSearchOverlayState extends State<TextSearchOverlay> {
                             });
                           },
                           side: BorderSide(
-                            color: Theme.of(context)
-                                .colorScheme
-                                .onSurfaceVariant,
+                            color: Theme.of(
+                              context,
+                            ).colorScheme.onSurfaceVariant,
                             width: 2,
                           ),
                         ),
@@ -1228,9 +1243,9 @@ class TextSearchOverlayState extends State<TextSearchOverlay> {
                             });
                           },
                           side: BorderSide(
-                            color: Theme.of(context)
-                                .colorScheme
-                                .onSurfaceVariant,
+                            color: Theme.of(
+                              context,
+                            ).colorScheme.onSurfaceVariant,
                             width: 2,
                           ),
                         ),

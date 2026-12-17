@@ -1,9 +1,9 @@
 import 'dart:convert';
 import 'dart:math';
 
-import 'package:flutter/material.dart';
 import 'package:flutter/scheduler.dart';
 import 'package:google_generative_ai/google_generative_ai.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:syncfusion_flutter_maps/maps.dart';
 
 import '../../../model/sample_view.dart';
@@ -250,39 +250,37 @@ class _MapLocationFinderState extends SampleViewState
                                     padding: EdgeInsets.zero,
                                     shrinkWrap: true,
                                     itemCount: options.length,
-                                    itemBuilder:
-                                        (BuildContext context, int index) {
-                                          final String option = options
-                                              .elementAt(index);
-                                          if (!_validSentences.contains(
-                                            option,
-                                          )) {
-                                            return ListTile(
-                                              title: Text(
-                                                'Offline search provides results for "Hospitals in New York" and "Hotels in Denver". To get more results, connect to the internet and gemini',
-                                                style: TextStyle(
-                                                  color: model
-                                                      .themeData
-                                                      .colorScheme
-                                                      .onPrimaryContainer,
-                                                  fontSize: 12,
-                                                ),
-                                              ),
-                                            );
-                                          }
-                                          return ListTile(
-                                            title: Text(
-                                              option,
-                                              style: TextStyle(
-                                                color: model
-                                                    .themeData
-                                                    .colorScheme
-                                                    .primary,
-                                              ),
+                                    itemBuilder: (BuildContext context, int index) {
+                                      final String option = options.elementAt(
+                                        index,
+                                      );
+                                      if (!_validSentences.contains(option)) {
+                                        return ListTile(
+                                          title: Text(
+                                            'Offline search provides results for "Hospitals in New York" and "Hotels in Denver". To get more results, connect to the internet and gemini',
+                                            style: TextStyle(
+                                              color: model
+                                                  .themeData
+                                                  .colorScheme
+                                                  .onPrimaryContainer,
+                                              fontSize: 12,
                                             ),
-                                            onTap: () => onSelected(option),
-                                          );
-                                        },
+                                          ),
+                                        );
+                                      }
+                                      return ListTile(
+                                        title: Text(
+                                          option,
+                                          style: TextStyle(
+                                            color: model
+                                                .themeData
+                                                .colorScheme
+                                                .primary,
+                                          ),
+                                        ),
+                                        onTap: () => onSelected(option),
+                                      );
+                                    },
                                   ),
                                 ),
                               ),

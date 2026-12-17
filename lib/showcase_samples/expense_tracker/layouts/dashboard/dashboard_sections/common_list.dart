@@ -1,6 +1,5 @@
-import 'package:flutter/material.dart';
-
 import 'package:intl/intl.dart';
+import 'package:material_ui/material_ui.dart';
 // ignore: depend_on_referenced_packages
 import 'package:syncfusion_flutter_core/core.dart';
 import 'package:syncfusion_flutter_gauges/gauges.dart';
@@ -378,9 +377,9 @@ class CommonList extends StatelessWidget {
                                     // height: 10,
                                     letterSpacing: 0.15,
                                     fontWeight: FontWeight.w500,
-                                    color: Theme.of(context)
-                                        .colorScheme
-                                        .onPrimary,
+                                    color: Theme.of(
+                                      context,
+                                    ).colorScheme.onPrimary,
                                   ),
                             ),
                           ),

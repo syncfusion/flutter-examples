@@ -1,9 +1,10 @@
 /// Dart import.
 import 'dart:math';
 
-/// Package imports.
-import 'package:flutter/material.dart';
 import 'package:flutter/scheduler.dart';
+
+/// Package imports.
+import 'package:material_ui/material_ui.dart';
 
 /// Calendar import.
 import 'package:syncfusion_flutter_calendar/calendar.dart';

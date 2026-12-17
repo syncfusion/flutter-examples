@@ -3,10 +3,11 @@
 
 import 'dart:core';
 
-/// Packages import
-import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:intl/intl.dart';
+
+/// Packages import
+import 'package:material_ui/material_ui.dart';
 import 'package:syncfusion_flutter_datagrid/datagrid.dart';
 import 'package:syncfusion_flutter_datagrid_export/export.dart';
 import 'package:syncfusion_flutter_pdf/pdf.dart';
@@ -94,8 +95,9 @@ class _ExportingDataGridState extends SampleViewState {
         cellExport: (DataGridCellPdfExportDetails details) {
           if (details.cellType == DataGridExportCellType.row) {
             if (details.columnName == 'Shipped Date') {
-              details.pdfCell.value = DateFormat('MM/dd/yyyy')
-                  .format(DateTime.parse(details.pdfCell.value));
+              details.pdfCell.value = DateFormat(
+                'MM/dd/yyyy',
+              ).format(DateTime.parse(details.pdfCell.value));
             }
           }
         },

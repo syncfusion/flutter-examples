@@ -1,5 +1,5 @@
 /// Package import.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Chart import.
 import 'package:syncfusion_flutter_charts/charts.dart';
@@ -98,7 +98,7 @@ class _LabelActionState extends SampleViewState {
                 value: _selectedType,
                 items: _labelList!.map((String value) {
                   return DropdownMenuItem<String>(
-                    value: (value != null) ? value : 'hide',
+                    value: value,
                     child: Text(
                       value,
                       style: TextStyle(color: model.textColor),

@@ -1,5 +1,5 @@
 /// Flutter package imports.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Map import.
 import 'package:syncfusion_flutter_maps/maps.dart';

@@ -1,5 +1,5 @@
 /// Package import.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Chart import.
 import 'package:syncfusion_flutter_charts/charts.dart';
@@ -120,7 +120,7 @@ class _DataLabelDefaultState extends SampleViewState {
           value: _labelAlignment,
           items: _chartAlign!.map((String value) {
             return DropdownMenuItem<String>(
-              value: (value != null) ? value : 'center',
+              value: value,
               child: Text(value, style: TextStyle(color: model.textColor)),
             );
           }).toList(),
@@ -149,7 +149,7 @@ class _DataLabelDefaultState extends SampleViewState {
           value: _labelPosition,
           items: _positionType!.map((String value) {
             return DropdownMenuItem<String>(
-              value: (value != null) ? value : 'top',
+              value: value,
               child: Text(value, style: TextStyle(color: model.textColor)),
             );
           }).toList(),

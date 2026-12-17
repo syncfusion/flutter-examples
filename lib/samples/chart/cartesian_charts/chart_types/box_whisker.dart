@@ -1,5 +1,5 @@
 /// Package import.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Chart import.
 import 'package:syncfusion_flutter_charts/charts.dart';
@@ -142,7 +142,7 @@ class _BoxWhiskerState extends SampleViewState {
             value: _selectMode,
             items: _modeType!.map((String value) {
               return DropdownMenuItem<String>(
-                value: (value != null) ? value : 'normal',
+                value: value,
                 child: Text(value, style: TextStyle(color: model.textColor)),
               );
             }).toList(),

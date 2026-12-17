@@ -1,7 +1,7 @@
 /// Packages import
 // ignore_for_file: depend_on_referenced_packages
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Core import
 import 'package:syncfusion_flutter_core/theme.dart';
@@ -197,7 +197,7 @@ class _ColumnResizingDataGridState extends SampleViewState {
                         value: _columnResizeMode,
                         items: _columnResize.map((String value) {
                           return DropdownMenuItem<String>(
-                            value: (value != null) ? value : 'onResize',
+                            value: value,
                             child: Text(
                               value,
                               textAlign: TextAlign.center,

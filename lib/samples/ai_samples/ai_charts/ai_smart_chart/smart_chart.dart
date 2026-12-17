@@ -1,12 +1,12 @@
 import 'dart:async';
 import 'dart:typed_data';
 
-import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 
 /// Generative ai import
 import 'package:google_generative_ai/google_generative_ai.dart';
 import 'package:image_picker/image_picker.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Local import.
 import '../../../../model/sample_view.dart';
@@ -740,7 +740,8 @@ class _SmartAIChartState extends SampleViewState {
                         style: TextStyle(fontSize: 14),
                       ),
                       TextSpan(
-                        text: '“Create a doughnut chart showing 2024 Q3 metal sales in the USA.”',
+                        text:
+                            '“Create a doughnut chart showing 2024 Q3 metal sales in the USA.”',
                         style: TextStyle(
                           fontStyle: FontStyle.italic,
                           color: textColor,
@@ -804,7 +805,8 @@ class _SmartAIChartState extends SampleViewState {
                         style: TextStyle(fontWeight: FontWeight.bold),
                       ),
                       TextSpan(
-                        text: 'Area, bar, bubble, column, doughnut, line, pie, radial bar and scatter',
+                        text:
+                            'Area, bar, bubble, column, doughnut, line, pie, radial bar and scatter',
                       ),
                       TextSpan(text: '.\n'),
                       TextSpan(
@@ -812,7 +814,8 @@ class _SmartAIChartState extends SampleViewState {
                         style: TextStyle(fontWeight: FontWeight.bold),
                       ),
                       TextSpan(
-                        text: 'Data labels, data source updates, legends, tooltips',
+                        text:
+                            'Data labels, data source updates, legends, tooltips',
                       ),
                     ],
                   ),
@@ -1006,12 +1009,10 @@ class GradientBorder extends SingleChildRenderObjectWidget {
 
 class RenderGradientBorder extends RenderProxyBox {
   RenderGradientBorder({
-    required Gradient gradient,
-    required double width,
-    required Radius borderRadius,
-  }) : _gradient = gradient,
-       _width = width,
-       _borderRadius = borderRadius;
+    required Gradient this._gradient,
+    required this._width,
+    required this._borderRadius,
+  });
 
   Gradient? get gradient => _gradient;
   Gradient? _gradient;

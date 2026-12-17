@@ -1,6 +1,5 @@
 import 'package:flutter/gestures.dart';
-import 'package:flutter/material.dart';
-import 'package:flutter_localizations/flutter_localizations.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:syncfusion_localizations/syncfusion_localizations.dart';
 import 'package:url_launcher/url_launcher.dart';
 
@@ -884,10 +883,11 @@ class _SampleInputContainerState extends State<_SampleInputContainer> {
               if (currentSampleRoute.routeName != null) {
                 SampleModel.sampleRoutes.removeAt(i);
                 isReplaced = true;
-                await Navigator.of(context)
-                    .pushReplacementNamed<dynamic, dynamic>(
-                      currentSampleRoute.routeName!,
-                    );
+                await Navigator.of(
+                  context,
+                ).pushReplacementNamed<dynamic, dynamic>(
+                  currentSampleRoute.routeName!,
+                );
               }
             }
           }
@@ -2201,7 +2201,7 @@ class _OutputContainerState extends State<_OutputContainer> {
       return ClipRect(
         child: MaterialApp(
           localizationsDelegates: const [
-            GlobalMaterialLocalizations.delegate,
+            ...GlobalMaterialLocalizations.delegates,
             SfGlobalLocalizations.delegate,
           ],
           supportedLocales: const [Locale('en', 'US'), Locale('ar', 'AE')],

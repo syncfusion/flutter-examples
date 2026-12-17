@@ -1,5 +1,5 @@
 /// Flutter package imports
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Barcode imports
 import 'package:syncfusion_flutter_barcodes/barcodes.dart';

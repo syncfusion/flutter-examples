@@ -1,6 +1,6 @@
 /// Flutter package imports
 import 'package:flutter/foundation.dart' show kIsWeb;
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Map import
 import 'package:syncfusion_flutter_maps/maps.dart';
@@ -763,8 +763,9 @@ class _MapSelectionPageState extends SampleViewState {
                                             alignment: Alignment.centerRight,
                                             child: GestureDetector(
                                               onTap: () {
-                                                ScaffoldMessenger.of(context)
-                                                    .removeCurrentSnackBar();
+                                                ScaffoldMessenger.of(
+                                                  context,
+                                                ).removeCurrentSnackBar();
                                               },
                                               child: const Icon(
                                                 Icons.close,

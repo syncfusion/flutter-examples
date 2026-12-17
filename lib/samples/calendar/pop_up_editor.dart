@@ -1,6 +1,6 @@
 /// Package imports.
-import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Calendar import.
 import 'package:syncfusion_flutter_calendar/calendar.dart';
@@ -666,8 +666,7 @@ class _PopUpAppointmentEditorState extends State<PopUpAppointmentEditor> {
                     ),
                     fillColor: widget.model.primaryColor,
                     onPressed: () {
-                      if (widget.selectedAppointment != null ||
-                          widget.newAppointment != null) {
+                      if (widget.selectedAppointment != null) {
                         if (widget.events.appointments!.isNotEmpty &&
                             widget.events.appointments!.contains(
                               widget.selectedAppointment,

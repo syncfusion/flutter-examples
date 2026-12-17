@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:web/web.dart' as web;
 
 import 'meta_tag.dart';
@@ -40,9 +40,11 @@ class WebMetaTagUpdate implements MetaTagUpdate {
       return;
     }
 
-    web.HTMLMetaElement? metaTag = web.document.head?.querySelector(
-      'meta[property="$name"], meta[name="$name"]',
-    ) as web.HTMLMetaElement?;
+    web.HTMLMetaElement? metaTag =
+        web.document.head?.querySelector(
+              'meta[property="$name"], meta[name="$name"]',
+            )
+            as web.HTMLMetaElement?;
 
     if (metaTag == null) {
       metaTag = web.document.createElement('meta') as web.HTMLMetaElement;

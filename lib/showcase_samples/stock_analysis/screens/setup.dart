@@ -2,8 +2,8 @@
 // Handles initial user setup and profile creation
 // Provides a responsive form layout for mobile and desktop
 
-import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
 import '../../../meta_tag/meta_tag.dart';

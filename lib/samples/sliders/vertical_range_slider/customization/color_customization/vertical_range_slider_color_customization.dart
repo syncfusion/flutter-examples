@@ -1,5 +1,5 @@
 ///Package import
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 ///Local import
 import '../../../../../model/sample_view.dart';

@@ -1,5 +1,5 @@
 /// Package import
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:syncfusion_flutter_charts/sparkcharts.dart';
 
 /// Chart import
@@ -149,7 +149,7 @@ class _SparklineCustomizationState extends SampleViewState {
                   value: _selectedMarkerDisplayMode,
                   items: _markerDisplayModeList.map((String value) {
                     return DropdownMenuItem<String>(
-                      value: (value != null) ? value : 'none',
+                      value: value,
                       child: Text(
                         value,
                         style: TextStyle(color: model.textColor),
@@ -180,7 +180,7 @@ class _SparklineCustomizationState extends SampleViewState {
                   value: _selectedDatalabelDisplayMode,
                   items: _datalabelDisplayModeList.map((String value) {
                     return DropdownMenuItem<String>(
-                      value: (value != null) ? value : 'none',
+                      value: value,
                       child: Text(
                         value,
                         style: TextStyle(color: model.textColor),

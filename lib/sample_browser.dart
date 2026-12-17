@@ -3,9 +3,8 @@ import 'dart:io' show Platform;
 
 /// package imports
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:flutter_localizations/flutter_localizations.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:syncfusion_localizations/syncfusion_localizations.dart';
 import 'package:url_launcher/url_launcher.dart';
 
@@ -192,7 +191,7 @@ class _SampleBrowserState extends State<SampleBrowser> {
       routes: navigationRoutes,
       // ignore: always_specify_types
       localizationsDelegates: const [
-        GlobalMaterialLocalizations.delegate,
+        ...GlobalMaterialLocalizations.delegates,
         SfGlobalLocalizations.delegate,
       ],
       supportedLocales: const <Locale>[Locale('en', 'US'), Locale('ar', 'AE')],
@@ -223,7 +222,7 @@ class _SampleBrowserState extends State<SampleBrowser> {
       debugShowCheckedModeBanner: false,
       title: 'Demos & Examples of Syncfusion Flutter Widgets',
       localizationsDelegates: const <LocalizationsDelegate<dynamic>>[
-        GlobalMaterialLocalizations.delegate,
+        ...GlobalMaterialLocalizations.delegates,
         SfGlobalLocalizations.delegate,
       ],
       supportedLocales: const <Locale>[Locale('en', 'US'), Locale('ar', 'AE')],

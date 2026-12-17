@@ -1,5 +1,5 @@
 /// Package import.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Chart import.
 import 'package:syncfusion_flutter_charts/charts.dart';
@@ -28,7 +28,8 @@ class _BubbleDefaultState extends SampleViewState {
       enable: true,
       header: '',
       canShowMarker: false,
-      format: 'point.x\nLiteracy rate : point.x%\nGDP growth rate : point.y\nPopulation : point.sizeB',
+      format:
+          'point.x\nLiteracy rate : point.x%\nGDP growth rate : point.y\nPopulation : point.sizeB',
     );
     _chartData = <ChartSampleData>[
       ChartSampleData(x: 'China', xValue: 92.2, y: 7.8, size: 1.347),

@@ -1,5 +1,5 @@
 /// Package imports
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Barcode import
 // ignore: depend_on_referenced_packages
@@ -287,7 +287,7 @@ class _SelectionDataGridPageState extends SampleViewState {
                           value: _selectionMode,
                           items: _encoding.map((String value) {
                             return DropdownMenuItem<String>(
-                              value: (value != null) ? value : 'multiple',
+                              value: value,
                               child: Text(
                                 value,
                                 textAlign: TextAlign.center,

@@ -1,5 +1,5 @@
 /// Package import.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Chart import.
 import 'package:syncfusion_flutter_charts/charts.dart';
@@ -123,7 +123,7 @@ class _PieDataLabelsState extends SampleViewState {
               value: _selectedDataLabelPosition,
               items: _positionList!.map((String value) {
                 return DropdownMenuItem<String>(
-                  value: (value != null) ? value : 'outside',
+                  value: value,
                   child: Text(value, style: TextStyle(color: model.textColor)),
                 );
               }).toList(),
@@ -172,7 +172,7 @@ class _PieDataLabelsState extends SampleViewState {
                   ? null
                   : _overflowModeList!.map((String value) {
                       return DropdownMenuItem<String>(
-                        value: (value != null) ? value : 'none',
+                        value: value,
                         child: Text(
                           value,
                           style: TextStyle(color: model.textColor),
@@ -215,7 +215,7 @@ class _PieDataLabelsState extends SampleViewState {
               value: _connectorLineType,
               items: _connectorLineList!.map((String value) {
                 return DropdownMenuItem<String>(
-                  value: (value != null) ? value : 'line',
+                  value: value,
                   child: Text(value, style: TextStyle(color: model.textColor)),
                 );
               }).toList(),

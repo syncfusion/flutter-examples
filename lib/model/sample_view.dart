@@ -1,6 +1,5 @@
 /// Package import
-import 'package:flutter/material.dart';
-import 'package:flutter_localizations/flutter_localizations.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:syncfusion_localizations/syncfusion_localizations.dart';
 
 /// Local import
@@ -148,9 +147,7 @@ class LocalizationSampleViewState<T extends LocalizationSampleView>
     return Localizations(
       locale: model.locale!,
       delegates: const [
-        GlobalMaterialLocalizations.delegate,
-        GlobalWidgetsLocalizations.delegate,
-        GlobalCupertinoLocalizations.delegate,
+        ...GlobalMaterialLocalizations.delegates,
         SfGlobalLocalizations.delegate,
       ],
       child: Directionality(

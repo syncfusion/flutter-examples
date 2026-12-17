@@ -1,8 +1,8 @@
 /// Flutter package imports
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
 // ignore: depend_on_referenced_packages
 import 'package:intl/intl.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Gauge import.
 import 'package:syncfusion_flutter_gauges/gauges.dart';
@@ -380,11 +380,12 @@ class _SleepTrackerSampleState extends SampleViewState {
   }
 
   String _sleepDuration() {
-    final DateTime bedTime = DateFormat('hh:mm a')
-        .parse(_bedTimeAnnotation.toUpperCase())
-        .add(const Duration(days: 1));
-    DateTime wakeupTime = DateFormat('hh:mm a')
-        .parse(_wakeupTimeAnnotation.toUpperCase());
+    final DateTime bedTime = DateFormat(
+      'hh:mm a',
+    ).parse(_bedTimeAnnotation.toUpperCase()).add(const Duration(days: 1));
+    DateTime wakeupTime = DateFormat(
+      'hh:mm a',
+    ).parse(_wakeupTimeAnnotation.toUpperCase());
     if (_wakeupTimeAnnotation.contains('12:00 am')) {
       wakeupTime = wakeupTime.add(const Duration(days: 1));
     }

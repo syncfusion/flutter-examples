@@ -2,9 +2,9 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:google_generative_ai/google_generative_ai.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:syncfusion_flutter_pdf/pdf.dart';
 import 'package:syncfusion_flutter_pdfviewer/pdfviewer.dart';
@@ -665,9 +665,9 @@ class _SmartFillSampleState extends SampleViewState
                                     _isExpanded
                                         ? Icons.keyboard_arrow_down
                                         : Icons.keyboard_arrow_up,
-                                    color: Theme.of(context)
-                                        .colorScheme
-                                        .onSurfaceVariant,
+                                    color: Theme.of(
+                                      context,
+                                    ).colorScheme.onSurfaceVariant,
                                   ),
                                 ),
                                 Padding(
@@ -678,9 +678,9 @@ class _SmartFillSampleState extends SampleViewState
                                   child: Text(
                                     'Sample Content to copy',
                                     style: TextStyle(
-                                      color: Theme.of(context)
-                                          .colorScheme
-                                          .onSurfaceVariant,
+                                      color: Theme.of(
+                                        context,
+                                      ).colorScheme.onSurfaceVariant,
                                       fontSize: 17,
                                       fontWeight: FontWeight.bold,
                                     ),
@@ -738,9 +738,9 @@ class _SmartFillSampleState extends SampleViewState
                                 child: Text(
                                   'Sample Content to copy',
                                   style: TextStyle(
-                                    color: Theme.of(context)
-                                        .colorScheme
-                                        .onSurfaceVariant,
+                                    color: Theme.of(
+                                      context,
+                                    ).colorScheme.onSurfaceVariant,
                                     fontSize: 17,
                                     fontWeight: FontWeight.bold,
                                     overflow: TextOverflow.ellipsis,

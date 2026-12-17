@@ -2,7 +2,7 @@
 // Handles main application interface and layout management
 // Provides responsive views for desktop and mobile devices
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
 import '../dialogs/disclaimer_popup.dart';

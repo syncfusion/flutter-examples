@@ -3,7 +3,7 @@ import 'dart:ui' as ui;
 
 /// Package import.
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Chart import.
 import 'package:syncfusion_flutter_charts/charts.dart';
@@ -87,7 +87,7 @@ class _DoughnutGradientState extends SampleViewState {
                     value: _shaderType,
                     items: _shaderTypes!.map((String value) {
                       return DropdownMenuItem<String>(
-                        value: (value != null) ? value : 'point',
+                        value: value,
                         child: Text(
                           value,
                           style: TextStyle(color: model.textColor),

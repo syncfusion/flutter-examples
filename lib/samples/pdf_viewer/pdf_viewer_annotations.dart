@@ -1,7 +1,7 @@
 import 'dart:io';
 
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:path_provider/path_provider.dart';
 
 /// Core theme import
@@ -241,10 +241,11 @@ class _AnnotationsPdfViewerState extends SampleViewState {
     return Scaffold(
       appBar: appBar,
       body: FutureBuilder(
-        future: Future<dynamic>.delayed(const Duration(milliseconds: 200))
-            .then((dynamic value) {
-              _canShowPdf = true;
-            }),
+        future: Future<dynamic>.delayed(const Duration(milliseconds: 200)).then(
+          (dynamic value) {
+            _canShowPdf = true;
+          },
+        ),
         builder: (BuildContext context, AsyncSnapshot<Object?> snapshot) {
           final Widget pdfViewer = Listener(
             onPointerDown: (PointerDownEvent details) {
@@ -491,7 +492,7 @@ class _AnnotationsPdfViewerState extends SampleViewState {
         ),
       );
     }
-    overlayState?.insert(overlayEntry!);
+    overlayState.insert(overlayEntry);
     return overlayEntry;
   }
 

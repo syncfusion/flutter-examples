@@ -2,9 +2,9 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_markdown/flutter_markdown.dart';
 import 'package:google_generative_ai/google_generative_ai.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:syncfusion_flutter_chat/assist_view.dart';
 import 'package:syncfusion_flutter_pdf/pdf.dart';
 import 'package:syncfusion_flutter_pdfviewer/pdfviewer.dart';
@@ -372,7 +372,8 @@ PDF files are structured with a header for identification, a body containing the
           } else {
             _addMessageAndRebuild(
               const AssistMessage.response(
-                data: 'Please connect to your preferred AI service for real-time queries.',
+                data:
+                    'Please connect to your preferred AI service for real-time queries.',
               ),
             );
           }

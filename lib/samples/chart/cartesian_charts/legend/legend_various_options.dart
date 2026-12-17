@@ -1,6 +1,6 @@
 /// Package imports.
-import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Chart import.
 import 'package:syncfusion_flutter_charts/charts.dart';
@@ -211,7 +211,7 @@ class _CartesianLegendOptionsState extends SampleViewState {
                               value: _selectedPosition,
                               items: _positionList!.map((String value) {
                                 return DropdownMenuItem<String>(
-                                  value: (value != null) ? value : 'auto',
+                                  value: value,
                                   child: Text(
                                     value,
                                     style: TextStyle(color: model.textColor),
@@ -252,7 +252,7 @@ class _CartesianLegendOptionsState extends SampleViewState {
                               value: _selectedMode,
                               items: _modeList!.map((String value) {
                                 return DropdownMenuItem<String>(
-                                  value: (value != null) ? value : 'wrap',
+                                  value: value,
                                   child: Text(
                                     value,
                                     style: TextStyle(color: model.textColor),

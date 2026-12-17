@@ -1,5 +1,5 @@
 /// Package import.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Chart import.
 import 'package:syncfusion_flutter_charts/charts.dart';
@@ -79,7 +79,7 @@ class _PieTooltipPositionState extends SampleViewState {
             value: _selectedTooltipPosition,
             items: _tooltipPositionList!.map((String value) {
               return DropdownMenuItem<String>(
-                value: (value != null) ? value : 'auto',
+                value: value,
                 child: Text(value, style: TextStyle(color: model.textColor)),
               );
             }).toList(),
